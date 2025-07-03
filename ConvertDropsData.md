@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -36,7 +36,7 @@ Defaults to []
 
 
 
-### ignoreSilkTouch - Optional [boolean](boolean)
+### ignoreSilkTouch - Optional boolean
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### displayName - Required [string](string)
+### displayName - Required string
 
 
 

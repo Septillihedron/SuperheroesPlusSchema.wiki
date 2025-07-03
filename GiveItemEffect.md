@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### dropIfFull - Optional [boolean](boolean)
+### dropIfFull - Optional boolean
 
 
 

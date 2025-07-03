@@ -20,7 +20,7 @@ Defaults to SELF
 
 
 
-### fly - Optional [boolean](boolean)
+### fly - Optional boolean
 
 
 

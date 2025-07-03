@@ -8,7 +8,7 @@
 
 
 
-### displayName - Optional [string](string)
+### displayName - Optional string
 
 
 
@@ -16,7 +16,7 @@
 
 
 
-### isUnbreakable - Optional [boolean](boolean)
+### isUnbreakable - Optional boolean
 
 
 
@@ -24,7 +24,7 @@ Defaults to false
 
 
 
-### durability - Optional [integer](integer)
+### durability - Optional integer
 
 
 
@@ -32,7 +32,7 @@ Defaults to 0
 
 
 
-### customModelData - Optional [integer](integer)
+### customModelData - Optional integer
 
 
 

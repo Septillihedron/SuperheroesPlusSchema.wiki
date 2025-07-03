@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,11 +32,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### damage - Optional [number](number)
+### damage - Optional number
 
 
 
@@ -44,7 +44,7 @@ Defaults to 5.0
 
 
 
-### maxDistance - Optional [number](number)
+### maxDistance - Optional number
 
 
 
@@ -52,7 +52,7 @@ Defaults to 64
 
 
 
-### bulletSize - Optional [number](number)
+### bulletSize - Optional number
 
 
 

@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 

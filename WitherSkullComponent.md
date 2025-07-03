@@ -8,7 +8,7 @@
 
 
 
-### isCharged - Optional [boolean](boolean)
+### isCharged - Optional boolean
 
 
 

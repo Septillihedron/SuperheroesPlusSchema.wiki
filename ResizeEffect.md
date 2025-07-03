@@ -44,7 +44,7 @@ Defaults to SELF
 
 
 
-### retainHealth - Optional [boolean](boolean)
+### retainHealth - Optional boolean
 
 
 

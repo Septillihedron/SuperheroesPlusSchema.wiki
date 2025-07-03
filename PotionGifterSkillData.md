@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 10
 
 
 
-### receiverMessage - Optional [string](string)
+### receiverMessage - Optional string
 
 
 
@@ -36,7 +36,7 @@ Defaults to <grey><i>You have received a potion effect.
 
 
 
-### giverMessage - Optional [string](string)
+### giverMessage - Optional string
 
 
 
@@ -44,7 +44,7 @@ Defaults to <grey><i>You gave them a potion effect.
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 

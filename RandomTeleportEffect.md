@@ -20,7 +20,7 @@ Defaults to SELF
 
 
 
-### maxDistance - Optional [number](number)
+### maxDistance - Optional number
 
 
 
@@ -32,7 +32,7 @@ Defaults to 10
 
 
 
-### minDistance - Optional [number](number)
+### minDistance - Optional number
 
 
 

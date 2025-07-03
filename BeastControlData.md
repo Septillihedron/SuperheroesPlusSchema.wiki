@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### maxDistance - Optional [number](number)
+### maxDistance - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 32.0
 
 
 
-### targetMobs - Optional [boolean](boolean)
+### targetMobs - Optional boolean
 
 
 
@@ -36,7 +36,7 @@ Defaults to true
 
 
 
-### glowDuration - Optional [number](number)
+### glowDuration - Optional number
 
 
 
@@ -44,7 +44,7 @@ Defaults to 3.0
 
 
 
-### attackItself - Optional [boolean](boolean)
+### attackItself - Optional boolean
 
 
 

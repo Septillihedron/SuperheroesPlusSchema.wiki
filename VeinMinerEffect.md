@@ -44,7 +44,7 @@ Defaults to 0.05
 
 
 
-### limit - Optional [integer](integer)
+### limit - Optional integer
 
 
 
@@ -56,7 +56,7 @@ Defaults to 10
 
 
 
-### allowMultiTypeVein - Optional [boolean](boolean)
+### allowMultiTypeVein - Optional boolean
 
 
 

@@ -8,11 +8,11 @@
 
 
 
-### type - Required [string](string)
+### type - Required string
 
 
 
-### onlyProjectiles - Optional [boolean](boolean)
+### onlyProjectiles - Optional boolean
 
 
 

@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### shouldGlide - Optional [boolean](boolean)
+### shouldGlide - Optional boolean
 
 
 
@@ -48,7 +48,7 @@ Defaults to true
 
 
 
-### glide - Optional [boolean](boolean)
+### glide - Optional boolean
 
 
 

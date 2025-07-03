@@ -16,7 +16,7 @@ Defaults to STONE
 
 
 
-### amount - Optional [integer](integer)
+### amount - Optional integer
 
 
 
@@ -28,7 +28,7 @@ Defaults to 1
 
 
 
-### quantity - Optional [integer](integer)
+### quantity - Optional integer
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### type - Optional [string](string)
+### type - Optional string
 
 
 
@@ -16,7 +16,7 @@ Defaults to YAML
 
 
 
-### host - Optional [string](string)
+### host - Optional string
 
 
 
@@ -24,7 +24,7 @@ Defaults to this needs filling with your host name if using mysql
 
 
 
-### port - Optional [integer](integer)
+### port - Optional integer
 
 
 
@@ -32,7 +32,7 @@ Defaults to 3306
 
 
 
-### name - Optional [string](string)
+### name - Optional string
 
 
 
@@ -40,7 +40,7 @@ Defaults to this needs filling with the database name if using mysql
 
 
 
-### username - Optional [string](string)
+### username - Optional string
 
 
 
@@ -48,7 +48,7 @@ Defaults to this needs filling with the username of the account being used to co
 
 
 
-### password - Optional [string](string)
+### password - Optional string
 
 
 

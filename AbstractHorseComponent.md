@@ -8,7 +8,7 @@
 
 
 
-### tamingDifficulty - Optional [integer](integer)
+### tamingDifficulty - Optional integer
 
 
 
@@ -16,7 +16,7 @@ Defaults to 1
 
 
 
-### jumpStrength - Optional [number](number)
+### jumpStrength - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 0.7
 
 
 
-### tamed - Optional [boolean](boolean)
+### tamed - Optional boolean
 
 
 
@@ -32,7 +32,7 @@ Defaults to false
 
 
 
-### hasSaddle - Optional [boolean](boolean)
+### hasSaddle - Optional boolean
 
 
 

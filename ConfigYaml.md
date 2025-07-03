@@ -8,7 +8,7 @@
 
 
 
-### config_version - Optional [string](string)
+### config_version - Optional string
 
 
 

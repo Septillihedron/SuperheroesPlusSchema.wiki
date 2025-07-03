@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -24,7 +24,7 @@ Defaults to {}
 
 
 
-### displayName - Optional [string](string)
+### displayName - Optional string
 
 
 
@@ -32,5 +32,5 @@ Defaults to {}
 
 
 
-### displayname - Optional [string](string)
+### displayname - Optional string
 

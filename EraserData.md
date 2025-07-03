@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,11 +32,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### range - Optional [number](number)
+### range - Optional number
 
 
 
@@ -44,7 +44,7 @@ Defaults to 30
 
 
 
-### removedMessage - Optional [string](string)
+### removedMessage - Optional string
 
 
 
@@ -52,7 +52,7 @@ Defaults to <player> has had their power erased temporarily!
 
 
 
-### returnedMessage - Optional [string](string)
+### returnedMessage - Optional string
 
 
 

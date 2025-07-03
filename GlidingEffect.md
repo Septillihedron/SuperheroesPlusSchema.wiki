@@ -20,7 +20,7 @@ Defaults to SELF
 
 
 
-### glide - Optional [boolean](boolean)
+### glide - Optional boolean
 
 
 

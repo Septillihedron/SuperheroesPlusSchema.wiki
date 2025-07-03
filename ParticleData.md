@@ -8,7 +8,7 @@
 
 
 
-### duration - Optional [number](number)
+### duration - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to PORTAL
 
 
 
-### amount - Optional [integer](integer)
+### amount - Optional integer
 
 
 
@@ -40,7 +40,7 @@ undocumented#
 
 
 
-### extra - Optional [number](number)
+### extra - Optional number
 
 
 
@@ -52,7 +52,7 @@ Defaults to 0
 
 
 
-### numberOfParticles - Optional [integer](integer)
+### numberOfParticles - Optional integer
 
 
 

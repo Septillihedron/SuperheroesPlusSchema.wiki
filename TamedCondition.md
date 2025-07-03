@@ -36,7 +36,7 @@ Defaults to OTHER
 
 
 
-### checkOwner - Optional [boolean](boolean)
+### checkOwner - Optional boolean
 
 
 

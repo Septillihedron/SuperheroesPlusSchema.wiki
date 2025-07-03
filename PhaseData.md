@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### minimumPhaseYAxis - Optional [number](number)
+### minimumPhaseYAxis - Optional number
 
 
 

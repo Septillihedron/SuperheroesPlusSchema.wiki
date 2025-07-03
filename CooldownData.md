@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 

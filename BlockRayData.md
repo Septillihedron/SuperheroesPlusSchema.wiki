@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### maxDistance - Optional [integer](integer)
+### maxDistance - Optional integer
 
 
 
@@ -28,7 +28,7 @@ Defaults to 20
 
 
 
-### shouldRevert - Optional [boolean](boolean)
+### shouldRevert - Optional boolean
 
 
 

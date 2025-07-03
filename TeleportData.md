@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,7 +32,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -44,7 +44,7 @@ undocumented#
 
 
 
-### distance - Optional [integer](integer)
+### distance - Optional integer
 
 
 
@@ -52,7 +52,7 @@ Defaults to 30
 
 
 
-### yAxisMultiplier - Optional [number](number)
+### yAxisMultiplier - Optional number
 
 
 

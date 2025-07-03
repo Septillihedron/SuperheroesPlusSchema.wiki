@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### range - Optional [integer](integer)
+### range - Optional integer
 
 
 
@@ -28,7 +28,7 @@ Defaults to 10
 
 
 
-### repel - Optional [boolean](boolean)
+### repel - Optional boolean
 
 
 
@@ -36,7 +36,7 @@ Defaults to false
 
 
 
-### mustSneak - Optional [boolean](boolean)
+### mustSneak - Optional boolean
 
 
 
@@ -60,7 +60,7 @@ undocumented#
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -68,7 +68,7 @@ Defaults to 10.0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -76,7 +76,7 @@ Defaults to <yellow><bold>Zeus <white>Cooldown: <s> seconds
 
 
 
-### sneak - Optional [boolean](boolean)
+### sneak - Optional boolean
 
 
 
@@ -84,7 +84,7 @@ Defaults to true
 
 
 
-### mustsneak - Optional [boolean](boolean)
+### mustsneak - Optional boolean
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### spread - Optional [number](number)
+### spread - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### yOffset - Optional [number](number)
+### yOffset - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 0
 
 
 
-### offset - Optional [number](number)
+### offset - Optional number
 
 
 

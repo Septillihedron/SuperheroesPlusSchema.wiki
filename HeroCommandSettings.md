@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 

@@ -36,7 +36,7 @@ Defaults to OTHER
 
 
 
-### maxDistance - Optional [number](number)
+### maxDistance - Optional number
 
 
 
@@ -48,7 +48,7 @@ Defaults to 16
 
 
 
-### distance - Optional [number](number)
+### distance - Optional number
 
 
 

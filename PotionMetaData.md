@@ -16,7 +16,7 @@ Defaults to SWIFTNESS
 
 
 
-### extended - Optional [boolean](boolean)
+### extended - Optional boolean
 
 
 
@@ -24,7 +24,7 @@ Defaults to false
 
 
 
-### upgraded - Optional [boolean](boolean)
+### upgraded - Optional boolean
 
 
 

@@ -68,7 +68,7 @@ Defaults to 1.0
 
 
 
-### repeats - Optional [integer](integer)
+### repeats - Optional integer
 
 
 
@@ -92,7 +92,7 @@ Defaults to 1.0
 
 
 
-### numberOfRepeats - Optional [integer](integer)
+### numberOfRepeats - Optional integer
 
 
 

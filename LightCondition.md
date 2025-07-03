@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### checkNatural - Optional [boolean](boolean)
+### checkNatural - Optional boolean
 
 
 
@@ -48,7 +48,7 @@ Defaults to true
 
 
 
-### checkBlocks - Optional [boolean](boolean)
+### checkBlocks - Optional boolean
 
 
 
@@ -72,7 +72,7 @@ Defaults to -Infinity - Infinity
 
 
 
-### checkNaturalLight - Optional [boolean](boolean)
+### checkNaturalLight - Optional boolean
 
 
 
@@ -84,7 +84,7 @@ Defaults to true
 
 
 
-### checkBlockLight - Optional [boolean](boolean)
+### checkBlockLight - Optional boolean
 
 
 

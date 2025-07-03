@@ -8,33 +8,33 @@
 
 
 
-### gainedHero - Optional [string](string)
+### gainedHero - Optional string
 
 
 
-### noPermission - Optional [string](string)
+### noPermission - Optional string
 
 
 
-### currentHero - Optional [string](string)
+### currentHero - Optional string
 
 
 
-### heroCommandCooldown - Optional [string](string)
+### heroCommandCooldown - Optional string
 
 
 
-### invalidHeroMessage - Optional [string](string)
+### invalidHeroMessage - Optional string
 
 
 
-### invalidPlayerMessage - Optional [string](string)
+### invalidPlayerMessage - Optional string
 
 
 
-### invalidCommandMessage - Optional [string](string)
+### invalidCommandMessage - Optional string
 
 
 
-### invalidRerollGroupMessage - Optional [string](string)
+### invalidRerollGroupMessage - Optional string
 

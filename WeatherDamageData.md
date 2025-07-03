@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### damage - Optional [number](number)
+### damage - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 1.0
 
 
 
-### checkShelter - Optional [boolean](boolean)
+### checkShelter - Optional boolean
 
 
 

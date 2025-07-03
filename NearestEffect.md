@@ -44,7 +44,7 @@ Defaults to SELF
 
 
 
-### radius - Optional [number](number)
+### radius - Optional number
 
 
 

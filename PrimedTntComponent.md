@@ -8,7 +8,7 @@
 
 
 
-### fuseTicks - Optional [integer](integer)
+### fuseTicks - Optional integer
 
 
 

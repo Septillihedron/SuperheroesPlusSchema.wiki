@@ -8,7 +8,7 @@
 
 
 
-### configVersion - Optional [string](string)
+### configVersion - Optional string
 
 
 
@@ -28,7 +28,7 @@ Defaults to {}
 
 
 
-### config_version - Optional [string](string)
+### config_version - Optional string
 
 
 

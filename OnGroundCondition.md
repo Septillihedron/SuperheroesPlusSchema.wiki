@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### grounded - Optional [boolean](boolean)
+### grounded - Optional boolean
 
 
 
@@ -48,7 +48,7 @@ Defaults to true
 
 
 
-### isGrounded - Optional [boolean](boolean)
+### isGrounded - Optional boolean
 
 
 

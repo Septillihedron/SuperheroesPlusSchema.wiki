@@ -8,7 +8,7 @@
 
 
 
-### radius - Optional [number](number)
+### radius - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0.5
 
 
 
-### speed - Optional [number](number)
+### speed - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 1
 
 
 
-### waveFrequency - Optional [number](number)
+### waveFrequency - Optional number
 
 
 
@@ -32,7 +32,7 @@ Defaults to 1
 
 
 
-### height - Optional [number](number)
+### height - Optional number
 
 
 
@@ -40,7 +40,7 @@ Defaults to 2
 
 
 
-### wave_frequency - Optional [number](number)
+### wave_frequency - Optional number
 
 
 

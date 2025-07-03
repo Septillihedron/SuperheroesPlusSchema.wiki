@@ -8,15 +8,15 @@
 
 
 
-### name - Optional [string](string)
+### name - Optional string
 
 
 
-### colouredName - Optional [string](string)
+### colouredName - Optional string
 
 
 
-### description - Optional [string](string)
+### description - Optional string
 
 
 

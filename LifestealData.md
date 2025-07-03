@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### lifestealPercentage - Optional [number](number)
+### lifestealPercentage - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 5
 
 
 
-### lifestealpercentage - Optional [number](number)
+### lifestealpercentage - Optional number
 
 
 

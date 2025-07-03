@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -24,7 +24,7 @@ Defaults to {}
 
 
 
-### base64Skin - Optional [string](string)
+### base64Skin - Optional string
 
 
 
@@ -32,7 +32,7 @@ Defaults to SELF
 
 
 
-### base64skin - Optional [string](string)
+### base64skin - Optional string
 
 
 

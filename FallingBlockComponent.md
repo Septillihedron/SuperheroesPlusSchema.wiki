@@ -16,7 +16,7 @@ undocumented#
 
 
 
-### dropItem - Optional [boolean](boolean)
+### dropItem - Optional boolean
 
 
 
@@ -24,7 +24,7 @@ Defaults to true
 
 
 
-### cancelDrop - Optional [boolean](boolean)
+### cancelDrop - Optional boolean
 
 
 
@@ -32,7 +32,7 @@ Defaults to false
 
 
 
-### hurtEntities - Optional [boolean](boolean)
+### hurtEntities - Optional boolean
 
 
 
@@ -40,7 +40,7 @@ Defaults to false
 
 
 
-### damagePerBlock - Optional [number](number)
+### damagePerBlock - Optional number
 
 
 
@@ -48,7 +48,7 @@ Defaults to 2
 
 
 
-### maxDamage - Optional [integer](integer)
+### maxDamage - Optional integer
 
 
 

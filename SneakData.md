@@ -16,17 +16,17 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### mustSneak - Optional [boolean](boolean)
+### mustSneak - Optional boolean
 
 
 
-### needsInvisibility - Optional [boolean](boolean)
+### needsInvisibility - Optional boolean
 
 
 
-### sneak - Optional [boolean](boolean)
+### sneak - Optional boolean
 

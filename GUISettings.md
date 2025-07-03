@@ -8,17 +8,17 @@
 
 
 
-### startsOpen - Required [boolean](boolean)
+### startsOpen - Required boolean
 
 
 
-### onStart - Required [boolean](boolean)
+### onStart - Required boolean
 
 
 
-### closeable - Required [boolean](boolean)
+### closeable - Required boolean
 
 
 
-### canClose - Required [boolean](boolean)
+### canClose - Required boolean
 

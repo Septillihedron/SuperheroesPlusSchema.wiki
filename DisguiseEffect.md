@@ -16,7 +16,7 @@ Defaults to SELF
 
 
 
-### enable - Optional [boolean](boolean)
+### enable - Optional boolean
 
 
 

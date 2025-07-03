@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### npc - Optional [boolean](boolean)
+### npc - Optional boolean
 
 
 
@@ -48,7 +48,7 @@ Defaults to true
 
 
 
-### isNPC - Optional [boolean](boolean)
+### isNPC - Optional boolean
 
 
 

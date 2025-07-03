@@ -32,7 +32,7 @@ Defaults to { type: \"SNOWBALL\"}
 
 
 
-### velocity - Optional [number](number)
+### velocity - Optional number
 
 
 

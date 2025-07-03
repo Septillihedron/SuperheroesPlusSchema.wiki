@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,7 +32,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -44,7 +44,7 @@ Defaults to 2.0
 
 
 
-### creeperPower - Optional [number](number)
+### creeperPower - Optional number
 
 
 
@@ -52,7 +52,7 @@ Defaults to 1
 
 
 
-### upwardsVelocity - Optional [number](number)
+### upwardsVelocity - Optional number
 
 
 
@@ -68,7 +68,7 @@ Defaults to 7.0
 
 
 
-### creeper_power - Optional [number](number)
+### creeper_power - Optional number
 
 
 
@@ -76,7 +76,7 @@ Defaults to 1
 
 
 
-### upwards_velocity - Optional [number](number)
+### upwards_velocity - Optional number
 
 
 

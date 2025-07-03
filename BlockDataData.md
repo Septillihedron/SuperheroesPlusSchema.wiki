@@ -16,7 +16,7 @@ Defaults to STONE
 
 
 
-### level - Optional [integer](integer)
+### level - Optional integer
 
 
 
@@ -24,7 +24,7 @@ Defaults to -1
 
 
 
-### age - Optional [integer](integer)
+### age - Optional integer
 
 
 

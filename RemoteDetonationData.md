@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,11 +32,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### spawnsFire - Optional [boolean](boolean)
+### spawnsFire - Optional boolean
 
 
 
@@ -44,7 +44,7 @@ Defaults to false
 
 
 
-### breakBlocks - Optional [boolean](boolean)
+### breakBlocks - Optional boolean
 
 
 
@@ -52,7 +52,7 @@ Defaults to true
 
 
 
-### removeDetonatedEntity - Optional [boolean](boolean)
+### removeDetonatedEntity - Optional boolean
 
 
 
@@ -60,7 +60,7 @@ Defaults to true
 
 
 
-### explosionStrength - Optional [number](number)
+### explosionStrength - Optional number
 
 
 

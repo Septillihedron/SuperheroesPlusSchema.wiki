@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### minimumHunger - Optional [number](number)
+### minimumHunger - Optional number
 
 
 

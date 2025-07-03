@@ -16,7 +16,7 @@ Defaults to SELF
 
 
 
-### permanent - Optional [boolean](boolean)
+### permanent - Optional boolean
 
 
 
@@ -24,7 +24,7 @@ Defaults to true
 
 
 
-### heroName - Optional [string](string)
+### heroName - Optional string
 
 
 
@@ -32,11 +32,11 @@ Defaults to erased
 
 
 
-### description - Optional [string](string)
+### description - Optional string
 
 
 
-### broadcast - Optional [boolean](boolean)
+### broadcast - Optional boolean
 
 
 

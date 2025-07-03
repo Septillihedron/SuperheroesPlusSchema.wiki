@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,7 +32,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -44,7 +44,7 @@ Defaults to AIR
 
 
 
-### airCooldown - Optional [number](number)
+### airCooldown - Optional number
 
 
 
@@ -52,7 +52,7 @@ Defaults to 1
 
 
 
-### foodCost - Optional [integer](integer)
+### foodCost - Optional integer
 
 
 
@@ -60,7 +60,7 @@ Defaults to 0
 
 
 
-### minimumFood - Optional [integer](integer)
+### minimumFood - Optional integer
 
 
 
@@ -68,7 +68,7 @@ Defaults to 0
 
 
 
-### radius - Optional [number](number)
+### radius - Optional number
 
 
 
@@ -76,7 +76,7 @@ Defaults to 5
 
 
 
-### damage - Optional [number](number)
+### damage - Optional number
 
 
 
@@ -92,7 +92,7 @@ Defaults to AIR
 
 
 
-### diameterRadius - Optional [number](number)
+### diameterRadius - Optional number
 
 
 

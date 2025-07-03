@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### whitelist - Optional [boolean](boolean)
+### whitelist - Optional boolean
 
 
 

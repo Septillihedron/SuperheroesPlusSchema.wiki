@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### velocity - Optional [number](number)
+### velocity - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 2.5
 
 
 
-### upwardsVelocity - Optional [number](number)
+### upwardsVelocity - Optional number
 
 
 
@@ -36,7 +36,7 @@ Defaults to 1
 
 
 
-### tooMuscularMessage - Optional [string](string)
+### tooMuscularMessage - Optional string
 
 
 
@@ -44,7 +44,7 @@ Defaults to <player> <white> is too strong to sit in a vehicle!
 
 
 
-### maxPassengers - Optional [integer](integer)
+### maxPassengers - Optional integer
 
 
 
@@ -52,7 +52,7 @@ Defaults to 10
 
 
 
-### upwardsvelocity - Optional [number](number)
+### upwardsvelocity - Optional number
 
 
 
@@ -60,7 +60,7 @@ Defaults to 1
 
 
 
-### toomuscularmessage - Optional [string](string)
+### toomuscularmessage - Optional string
 
 
 
@@ -68,7 +68,7 @@ Defaults to <player> <white> is too strong to sit in a vehicle!
 
 
 
-### maxpassengers - Optional [integer](integer)
+### maxpassengers - Optional integer
 
 
 

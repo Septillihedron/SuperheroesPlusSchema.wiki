@@ -16,7 +16,7 @@ Defaults to ENTITY_GENERIC_EXPLODE
 
 
 
-### volume - Optional [number](number)
+### volume - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 1.0
 
 
 
-### pitch - Optional [number](number)
+### pitch - Optional number
 
 
 

@@ -44,7 +44,7 @@ Defaults to SELF
 
 
 
-### maxDistance - Optional [number](number)
+### maxDistance - Optional number
 
 
 
@@ -68,7 +68,7 @@ Defaults to NEVER
 
 
 
-### ignorePassables - Optional [boolean](boolean)
+### ignorePassables - Optional boolean
 
 
 
@@ -80,7 +80,7 @@ Defaults to true
 
 
 
-### alwaysHit - Optional [boolean](boolean)
+### alwaysHit - Optional boolean
 
 
 
@@ -92,7 +92,7 @@ Defaults to true
 
 
 
-### raySize - Optional [number](number)
+### raySize - Optional number
 
 
 
@@ -104,7 +104,7 @@ Defaults to 1.0
 
 
 
-### raysize - Optional [number](number)
+### raysize - Optional number
 
 
 

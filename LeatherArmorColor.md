@@ -8,7 +8,7 @@
 
 
 
-### red - Optional [integer](integer)
+### red - Optional integer
 
 
 
@@ -16,7 +16,7 @@ Defaults to -1
 
 
 
-### green - Optional [integer](integer)
+### green - Optional integer
 
 
 
@@ -24,7 +24,7 @@ Defaults to -1
 
 
 
-### blue - Optional [integer](integer)
+### blue - Optional integer
 
 
 

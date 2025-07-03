@@ -8,7 +8,7 @@
 
 
 
-### hasChest - Optional [boolean](boolean)
+### hasChest - Optional boolean
 
 
 

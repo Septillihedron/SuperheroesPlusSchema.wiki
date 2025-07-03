@@ -24,7 +24,7 @@ Defaults to LOCATION
 
 
 
-### updatePhysics - Optional [boolean](boolean)
+### updatePhysics - Optional boolean
 
 
 
@@ -32,7 +32,7 @@ Defaults to true
 
 
 
-### isPacket - Optional [boolean](boolean)
+### isPacket - Optional boolean
 
 
 

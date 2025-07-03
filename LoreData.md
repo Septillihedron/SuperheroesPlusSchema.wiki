@@ -1,13 +1,13 @@
 
 
-# LoreData - An array of[string](string)
+# LoreData - An array ofstring
 
 
 
 ## Structure
 
 ```yaml
-- A value of [string](string)
-- A value of [string](string)
+- A value of string
+- A value of string
 ...
 ```

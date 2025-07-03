@@ -8,5 +8,5 @@
 
 
 
-### size - Optional [integer](integer)
+### size - Optional integer
 

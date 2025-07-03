@@ -8,7 +8,7 @@
 
 
 
-### knockbackStrength - Optional [integer](integer)
+### knockbackStrength - Optional integer
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### damage - Optional [number](number)
+### damage - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 2.0
 
 
 
-### pierceLevel - Optional [integer](integer)
+### pierceLevel - Optional integer
 
 
 
@@ -32,7 +32,7 @@ Defaults to 0
 
 
 
-### critical - Optional [boolean](boolean)
+### critical - Optional boolean
 
 
 

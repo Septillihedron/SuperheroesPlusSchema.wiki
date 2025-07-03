@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -28,7 +28,7 @@ Defaults to {}
 
 
 
-### chance - Optional [number](number)
+### chance - Optional number
 
 
 

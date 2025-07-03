@@ -44,7 +44,7 @@ Defaults to CUSTOM
 
 
 
-### shouldTriggerEvents - Optional [boolean](boolean)
+### shouldTriggerEvents - Optional boolean
 
 
 

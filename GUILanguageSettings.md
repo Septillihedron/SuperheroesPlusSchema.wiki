@@ -8,7 +8,7 @@
 
 
 
-### name - Optional [string](string)
+### name - Optional string
 
 
 

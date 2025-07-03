@@ -36,7 +36,7 @@ Defaults to SELF
 
 
 
-### sneak - Optional [boolean](boolean)
+### sneak - Optional boolean
 
 
 

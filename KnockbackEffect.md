@@ -32,7 +32,7 @@ Defaults to 1.0
 
 
 
-### overwriteCurrentVelocity - Optional [boolean](boolean)
+### overwriteCurrentVelocity - Optional boolean
 
 
 

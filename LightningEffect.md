@@ -20,7 +20,7 @@ Defaults to SELF
 
 
 
-### fake - Optional [boolean](boolean)
+### fake - Optional boolean
 
 
 

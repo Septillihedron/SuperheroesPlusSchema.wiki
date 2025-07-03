@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### range - Optional [number](number)
+### range - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 3
 
 
 
-### isSneaking - Optional [boolean](boolean)
+### isSneaking - Optional boolean
 
 
 
@@ -36,7 +36,7 @@ Defaults to true
 
 
 
-### sneaking - Optional [boolean](boolean)
+### sneaking - Optional boolean
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### type - Required [string](string)
+### type - Required string
 
 
 

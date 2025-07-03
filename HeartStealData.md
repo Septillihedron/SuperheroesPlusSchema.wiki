@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### heartsGained - Optional [integer](integer)
+### heartsGained - Optional integer
 
 
 
@@ -36,7 +36,7 @@ Defaults to []
 
 
 
-### maxHearts - Optional [integer](integer)
+### maxHearts - Optional integer
 
 
 
@@ -44,7 +44,7 @@ Defaults to 24
 
 
 
-### heartsgained - Optional [integer](integer)
+### heartsgained - Optional integer
 
 
 
@@ -52,7 +52,7 @@ Defaults to 2
 
 
 
-### maxhearts - Optional [integer](integer)
+### maxhearts - Optional integer
 
 
 

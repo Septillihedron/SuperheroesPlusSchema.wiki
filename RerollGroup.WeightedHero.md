@@ -8,9 +8,9 @@
 
 
 
-### hero - Required [string](string)
+### hero - Required string
 
 
 
-### weight - Required [integer](integer)
+### weight - Required integer
 

@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### uniqueKey - Optional [string](string)
+### uniqueKey - Optional string
 
 
 
@@ -36,5 +36,5 @@ Defaults to MULTIPLY_SCALAR
 
 
 
-### unique_key - Optional [string](string)
+### unique_key - Optional string
 

@@ -44,7 +44,7 @@ Defaults to OTHER
 
 
 
-### onlyProjectiles - Optional [boolean](boolean)
+### onlyProjectiles - Optional boolean
 
 
 

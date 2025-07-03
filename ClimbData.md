@@ -16,19 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### proximity - Optional [number](number)
-
-
-
-Defaults to 0.2
-
-
-
-### climbSpeed - Optional [number](number)
+### proximity - Optional number
 
 
 
@@ -36,7 +28,15 @@ Defaults to 0.2
 
 
 
-### debug - Optional [boolean](boolean)
+### climbSpeed - Optional number
+
+
+
+Defaults to 0.2
+
+
+
+### debug - Optional boolean
 
 
 
@@ -52,7 +52,7 @@ Defaults to []
 
 
 
-### whitelist - Optional [boolean](boolean)
+### whitelist - Optional boolean
 
 
 
@@ -60,7 +60,7 @@ Defaults to true
 
 
 
-### speed - Optional [number](number)
+### speed - Optional number
 
 
 

@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### multiplier - Optional [number](number)
+### multiplier - Optional number
 
 
 
@@ -28,7 +28,7 @@ Defaults to 1
 
 
 
-### radius - Optional [number](number)
+### radius - Optional number
 
 
 

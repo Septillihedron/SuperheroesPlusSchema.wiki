@@ -12,7 +12,7 @@
 
 
 
-### strength - Optional [integer](integer)
+### strength - Optional integer
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### fuse - Optional [integer](integer)
+### fuse - Optional integer
 
 
 
@@ -16,7 +16,7 @@ Defaults to 30
 
 
 
-### ignite - Optional [boolean](boolean)
+### ignite - Optional boolean
 
 
 
@@ -24,7 +24,7 @@ Defaults to false
 
 
 
-### explosionRadius - Optional [integer](integer)
+### explosionRadius - Optional integer
 
 
 
@@ -32,7 +32,7 @@ Defaults to 3
 
 
 
-### powered - Optional [boolean](boolean)
+### powered - Optional boolean
 
 
 

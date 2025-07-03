@@ -8,7 +8,7 @@
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -32,11 +32,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### ammoCost - Optional [integer](integer)
+### ammoCost - Optional integer
 
 
 
@@ -68,7 +68,7 @@ undocumented#
 
 
 
-### canPickUp - Optional [boolean](boolean)
+### canPickUp - Optional boolean
 
 
 
@@ -76,7 +76,7 @@ Defaults to false
 
 
 
-### velocity - Optional [number](number)
+### velocity - Optional number
 
 
 
@@ -84,7 +84,7 @@ Defaults to 1.4
 
 
 
-### damage - Optional [number](number)
+### damage - Optional number
 
 
 

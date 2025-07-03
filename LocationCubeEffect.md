@@ -44,7 +44,7 @@ Defaults to SELF
 
 
 
-### verticalRadius - Optional [integer](integer)
+### verticalRadius - Optional integer
 
 
 
@@ -56,7 +56,7 @@ Defaults to 0
 
 
 
-### horizontalRadius - Optional [integer](integer)
+### horizontalRadius - Optional integer
 
 
 

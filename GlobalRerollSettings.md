@@ -8,7 +8,7 @@
 
 
 
-### itemEnabled - Optional [boolean](boolean)
+### itemEnabled - Optional boolean
 
 
 
@@ -16,9 +16,9 @@ Defaults to true
 
 
 
-### eachHeroRequiresPermission - Optional [boolean](boolean)
+### eachHeroRequiresPermission - Optional boolean
 
 
 
-### itemCooldown - Optional [number](number)
+### itemCooldown - Optional number
 

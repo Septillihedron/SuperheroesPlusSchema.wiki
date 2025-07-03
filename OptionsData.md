@@ -16,7 +16,7 @@ Defaults to []
 
 
 
-### scale - Optional [number](number)
+### scale - Optional number
 
 
 

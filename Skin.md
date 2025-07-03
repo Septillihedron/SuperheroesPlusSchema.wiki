@@ -8,9 +8,9 @@
 
 
 
-### value - Optional [string](string)
+### value - Optional string
 
 
 
-### signature - Optional [string](string)
+### signature - Optional string
 

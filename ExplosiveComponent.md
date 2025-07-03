@@ -8,11 +8,11 @@
 
 
 
-### yield - Optional [number](number)
+### yield - Optional number
 
 
 
-### isIncendiary - Optional [boolean](boolean)
+### isIncendiary - Optional boolean
 
 
 

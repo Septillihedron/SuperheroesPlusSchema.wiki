@@ -8,17 +8,17 @@
 
 
 
-### enabled - Required [boolean](boolean)
+### enabled - Required boolean
 
 
 
-### isEnabled - Required [boolean](boolean)
+### isEnabled - Required boolean
 
 
 
-### firstJoinTitle - Required [boolean](boolean)
+### firstJoinTitle - Required boolean
 
 
 
-### showHero - Required [boolean](boolean)
+### showHero - Required boolean
 

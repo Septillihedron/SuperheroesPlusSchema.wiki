@@ -12,13 +12,13 @@ Defaults to {red: 100, green: 0, blue: 200}
 
 
 
-### red - Required [integer](integer)
+### red - Required integer
 
 
 
-### green - Required [integer](integer)
+### green - Required integer
 
 
 
-### blue - Required [integer](integer)
+### blue - Required integer
 

@@ -8,7 +8,7 @@
 
 
 
-### angry - Optional [boolean](boolean)
+### angry - Optional boolean
 
 
 

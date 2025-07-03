@@ -16,7 +16,7 @@ Defaults to REDSTONE
 
 
 
-### spellName - Optional [string](string)
+### spellName - Optional string
 
 
 
@@ -24,7 +24,7 @@ undocumented#
 
 
 
-### displayName - Optional [string](string)
+### displayName - Optional string
 
 
 
@@ -32,7 +32,7 @@ Defaults to <purple><spellName>
 
 
 
-### cooldownMessage - Optional [string](string)
+### cooldownMessage - Optional string
 
 
 
@@ -40,7 +40,7 @@ Defaults to <spellName> has <currentcooldown> seconds remaining.
 
 
 
-### moreFuelMessage - Optional [string](string)
+### moreFuelMessage - Optional string
 
 
 
@@ -48,7 +48,7 @@ Defaults to This spell needs <fuelneeded> more <fuel>
 
 
 
-### cooldown - Optional [number](number)
+### cooldown - Optional number
 
 
 
@@ -56,7 +56,7 @@ Defaults to 1
 
 
 
-### cost - Optional [integer](integer)
+### cost - Optional integer
 
 
 
@@ -72,7 +72,7 @@ Defaults to []
 
 
 
-### displayNameFormat - Optional [string](string)
+### displayNameFormat - Optional string
 
 
 
@@ -96,7 +96,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### canEquip - Optional [boolean](boolean)
+### canEquip - Optional boolean
 
 
 

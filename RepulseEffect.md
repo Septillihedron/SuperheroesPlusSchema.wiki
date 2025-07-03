@@ -20,7 +20,7 @@ Defaults to OTHER
 
 
 
-### velocity - Optional [number](number)
+### velocity - Optional number
 
 
 
@@ -32,7 +32,7 @@ Defaults to 1.0
 
 
 
-### add - Optional [boolean](boolean)
+### add - Optional boolean
 
 
 

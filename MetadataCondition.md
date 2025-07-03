@@ -56,7 +56,7 @@ Defaults to SELF
 
 
 
-### variable - Required [string](string)
+### variable - Required string
 
 
 

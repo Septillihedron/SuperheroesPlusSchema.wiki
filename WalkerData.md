@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -44,7 +44,7 @@ Defaults to []
 
 
 
-### isSneaking - Optional [boolean](boolean)
+### isSneaking - Optional boolean
 
 
 
@@ -52,7 +52,7 @@ Defaults to false
 
 
 
-### blocksDrop - Optional [boolean](boolean)
+### blocksDrop - Optional boolean
 
 
 
@@ -60,7 +60,7 @@ Defaults to true
 
 
 
-### shouldRevert - Optional [boolean](boolean)
+### shouldRevert - Optional boolean
 
 
 
@@ -68,7 +68,7 @@ Defaults to false
 
 
 
-### aboveFloor - Optional [boolean](boolean)
+### aboveFloor - Optional boolean
 
 
 
@@ -76,7 +76,7 @@ Defaults to false
 
 
 
-### canPlaceFloating - Optional [boolean](boolean)
+### canPlaceFloating - Optional boolean
 
 
 
@@ -92,7 +92,7 @@ Defaults to 15.0
 
 
 
-### sneaking - Optional [boolean](boolean)
+### sneaking - Optional boolean
 
 
 
@@ -100,7 +100,7 @@ Defaults to false
 
 
 
-### issneaking - Optional [boolean](boolean)
+### issneaking - Optional boolean
 
 
 

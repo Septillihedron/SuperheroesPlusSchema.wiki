@@ -8,7 +8,7 @@
 
 
 
-### immuneToZombification - Optional [boolean](boolean)
+### immuneToZombification - Optional boolean
 
 
 

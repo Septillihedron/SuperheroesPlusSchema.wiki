@@ -8,7 +8,7 @@
 
 
 
-### isBaby - Optional [boolean](boolean)
+### isBaby - Optional boolean
 
 
 

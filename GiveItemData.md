@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -24,7 +24,7 @@ Defaults to {}
 
 
 
-### canStore - Optional [boolean](boolean)
+### canStore - Optional boolean
 
 
 
@@ -32,7 +32,7 @@ Defaults to true
 
 
 
-### canDrop - Optional [boolean](boolean)
+### canDrop - Optional boolean
 
 
 
@@ -40,7 +40,7 @@ Defaults to true
 
 
 
-### canLoseOnDeath - Optional [boolean](boolean)
+### canLoseOnDeath - Optional boolean
 
 
 
@@ -48,7 +48,7 @@ Defaults to true
 
 
 
-### loseItemOnHeroLoss - Optional [boolean](boolean)
+### loseItemOnHeroLoss - Optional boolean
 
 
 
@@ -56,7 +56,7 @@ Defaults to true
 
 
 
-### dropsOnDeath - Optional [boolean](boolean)
+### dropsOnDeath - Optional boolean
 
 
 
@@ -64,7 +64,7 @@ Defaults to true
 
 
 
-### canDropOnDeath - Optional [boolean](boolean)
+### canDropOnDeath - Optional boolean
 
 
 

@@ -16,7 +16,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
@@ -36,7 +36,7 @@ Defaults to []
 
 
 
-### whitelist - Optional [boolean](boolean)
+### whitelist - Optional boolean
 
 
 
@@ -44,7 +44,7 @@ Defaults to false
 
 
 
-### expectedMaxDamage - Optional [number](number)
+### expectedMaxDamage - Optional number
 
 
 
@@ -52,7 +52,7 @@ Defaults to 30
 
 
 
-### maxDamage - Optional [number](number)
+### maxDamage - Optional number
 
 
 
@@ -60,7 +60,7 @@ Defaults to 15
 
 
 
-### minDamage - Optional [number](number)
+### minDamage - Optional number
 
 
 
@@ -68,7 +68,7 @@ Defaults to 0
 
 
 
-### priority - Optional [integer](integer)
+### priority - Optional integer
 
 
 
@@ -76,7 +76,7 @@ Defaults to 0
 
 
 
-### incoming - Optional [boolean](boolean)
+### incoming - Optional boolean
 
 
 
@@ -84,7 +84,7 @@ Defaults to false
 
 
 
-### outgoing - Optional [boolean](boolean)
+### outgoing - Optional boolean
 
 
 
@@ -92,7 +92,7 @@ Defaults to false
 
 
 
-### eased - Optional [boolean](boolean)
+### eased - Optional boolean
 
 
 
@@ -100,7 +100,7 @@ Defaults to false
 
 
 
-### limitProjectiles - Optional [boolean](boolean)
+### limitProjectiles - Optional boolean
 
 
 

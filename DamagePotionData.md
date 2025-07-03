@@ -12,7 +12,7 @@
 
 
 
-### duration - Optional [number](number)
+### duration - Optional number
 
 
 
@@ -20,7 +20,7 @@ Defaults to 5
 
 
 
-### potency - Optional [integer](integer)
+### potency - Optional integer
 
 
 
@@ -28,7 +28,7 @@ Defaults to 0
 
 
 
-### ambient - Optional [boolean](boolean)
+### ambient - Optional boolean
 
 
 
@@ -36,7 +36,7 @@ Defaults to true
 
 
 
-### hasParticles - Optional [boolean](boolean)
+### hasParticles - Optional boolean
 
 
 
@@ -52,7 +52,7 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 

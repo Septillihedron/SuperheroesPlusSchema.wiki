@@ -16,11 +16,11 @@ Defaults to {}
 
 
 
-### skill - Optional [string](string)
+### skill - Optional string
 
 
 
-### speedMultiplier - Optional [number](number)
+### speedMultiplier - Optional number
 
 
 

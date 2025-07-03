@@ -28,9 +28,9 @@ Defaults to {}
 
 
 
-### uniqueKey - Required [string](string)
+### uniqueKey - Required string
 
 
 
-### unique_key - Required [string](string)
+### unique_key - Required string
 

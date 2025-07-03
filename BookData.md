@@ -8,11 +8,11 @@
 
 
 
-### title - Required [string](string)
+### title - Required string
 
 
 
-### author - Required [string](string)
+### author - Required string
 
 
 

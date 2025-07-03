@@ -8,7 +8,7 @@
 
 
 
-### radius - Optional [number](number)
+### radius - Optional number
 
 
 
@@ -16,7 +16,7 @@ Defaults to 0.3
 
 
 
-### height - Optional [number](number)
+### height - Optional number
 
 
 
@@ -24,7 +24,7 @@ Defaults to 0.3
 
 
 
-### resolution - Optional [number](number)
+### resolution - Optional number
 
 
 

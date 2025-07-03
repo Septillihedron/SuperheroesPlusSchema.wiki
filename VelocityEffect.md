@@ -44,7 +44,7 @@ Defaults to SELF
 
 
 
-### component - Optional [string](string)
+### component - Optional string
 
 
 
