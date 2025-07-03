@@ -1,0 +1,32 @@
+
+
+# ConfigYaml - An object
+
+
+
+## Properties
+
+
+
+### config_version - Optional string
+
+
+
+### powerOnStart - Optional [PowerOnStartSettings](PowerOnStartSettings)
+
+
+
+### gui - Optional [GUISettings](GUISettings)
+
+
+
+### heroCommand - Optional [HeroCommandSettings](HeroCommandSettings)
+
+
+
+### defaultHero - Optional [Superhero](Superhero)
+
+
+
+### disabledWorlds - Optional Array of string
+
