@@ -16,5 +16,5 @@
 
 
 
-### pages - Required [string[]](string[])
+### pages - Required Array of string
 

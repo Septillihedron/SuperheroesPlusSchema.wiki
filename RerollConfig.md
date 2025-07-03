@@ -20,7 +20,7 @@ default#
 
 
 
-### rerollGroups - Optional [RerollGroup{}](RerollGroup{})
+### rerollGroups - Optional Record of [RerollGroup](RerollGroup)
 
 
 
@@ -40,7 +40,7 @@ default#
 
 
 
-### reroll_groups - Optional [RerollGroup{}](RerollGroup{})
+### reroll_groups - Optional Record of [RerollGroup](RerollGroup)
 
 
 

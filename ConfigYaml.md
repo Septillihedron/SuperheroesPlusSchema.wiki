@@ -28,5 +28,5 @@
 
 
 
-### disabledWorlds - Optional [string[]](string[])
+### disabledWorlds - Optional Array of string
 

@@ -12,5 +12,5 @@
 
 
 
-### aliases - Optional [string[]](string[])
+### aliases - Optional Array of string
 

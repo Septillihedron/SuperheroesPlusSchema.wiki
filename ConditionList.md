@@ -1,17 +1,17 @@
 
 
-# ConditionList - A mapping from name (any string) to [Condition](Condition)
+# ConditionList - A mapping from name (any string) to [Condition](Condition/Condition)
 
 
 
- A list of conditions
+A list of conditions
 
 
 
 ## Structure
 
 ```yaml
-name1: A value of [Condition](Condition)
-name2: A value of [Condition](Condition)
+name1: A value of [Condition](Condition/Condition)
+name2: A value of [Condition](Condition/Condition)
 ...
 ```

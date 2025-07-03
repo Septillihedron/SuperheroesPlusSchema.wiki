@@ -8,7 +8,7 @@
 
 
 
-### particles - Optional [ParticleData[]](ParticleData[])
+### particles - Optional Array of [ParticleData](ParticleData)
 
 
 

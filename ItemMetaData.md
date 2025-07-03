@@ -12,7 +12,7 @@
 
 
 
-### lore - Optional [string[]](string[])
+### lore - Optional Array of string
 
 
 
@@ -48,7 +48,7 @@ Defaults to 0
 
 
 
-### flags - Optional [ItemFlag[]](ItemFlag[])
+### flags - Optional Array of [ItemFlag](ItemFlag)
 
 
 
@@ -64,7 +64,7 @@ Defaults to []
 
 
 
-### enchantments - Optional [{Enchantment: integer}]({Enchantment: integer})
+### enchantments - Optional Mapping from [Enchantment](Enchantment) to integer}
 
 
 

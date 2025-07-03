@@ -4,7 +4,7 @@
 
 
 
- A skill
+A skill
 
 
 
@@ -12,11 +12,11 @@
 
 
 
-### trigger - Required [TriggerData](TriggerData)
+### trigger - Required [TriggerData](TriggerData/TriggerData)
 
 
 
- What triggers this skill
+What triggers this skill
 
 
 
@@ -24,7 +24,7 @@
 
 
 
- The list of effects to run
+The list of effects to run
 
 
 
@@ -32,5 +32,5 @@
 
 
 
- The condition that the effects will run
+The condition that the effects will run
 

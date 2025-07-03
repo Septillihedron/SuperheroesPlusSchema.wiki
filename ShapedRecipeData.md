@@ -8,7 +8,7 @@
 
 
 
-### recipe - Required [string[]](string[])
+### recipe - Required Array of string
 
 
 
@@ -16,7 +16,7 @@ Defaults to []
 
 
 
-### recipeKeys - Required [{Material: string}]({Material: string})
+### recipeKeys - Required Mapping from [Material](Material) to string}
 
 
 

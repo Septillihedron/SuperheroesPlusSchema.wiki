@@ -8,7 +8,7 @@
 
 
 
-### enchantMap - Optional [{Enchantment: RangeData}]({Enchantment: RangeData})
+### enchantMap - Optional Mapping from [Enchantment](Enchantment) to [RangeData](RangeData)}
 
 
 

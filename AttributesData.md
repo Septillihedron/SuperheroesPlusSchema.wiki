@@ -8,7 +8,7 @@
 
 
 
-### attributes - Optional [{Attribute: number}]({Attribute: number})
+### attributes - Optional Mapping from [Attribute](Attribute) to number}
 
 
 

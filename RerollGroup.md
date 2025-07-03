@@ -8,7 +8,7 @@
 
 
 
-### weightedHeroes - Optional [RerollGroup.WeightedHero[]](RerollGroup.WeightedHero[])
+### weightedHeroes - Optional Array of [RerollGroup.WeightedHero](RerollGroup.WeightedHero)
 
 
 
@@ -20,7 +20,7 @@ Defaults to []
 
 
 
-### heroes - Optional [RerollGroup.WeightedHero[]](RerollGroup.WeightedHero[])
+### heroes - Optional Array of [RerollGroup.WeightedHero](RerollGroup.WeightedHero)
 
 
 

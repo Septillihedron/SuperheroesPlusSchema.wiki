@@ -8,7 +8,7 @@
 
 
 
-### colours - Optional [Color[]](Color[])
+### colours - Optional Array of [Color](Color)
 
 
 

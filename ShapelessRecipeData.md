@@ -12,7 +12,7 @@
 
 
 
-### ingredients - Required [{Material: integer}]({Material: integer})
+### ingredients - Required Mapping from [Material](Material) to integer}
 
 
 

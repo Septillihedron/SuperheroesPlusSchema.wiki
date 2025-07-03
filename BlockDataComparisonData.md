@@ -8,7 +8,7 @@
 
 
 
-### types - Optional [Material[]](Material[])
+### types - Optional Array of [Material](Material)
 
 
 

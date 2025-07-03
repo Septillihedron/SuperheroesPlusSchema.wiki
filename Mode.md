@@ -4,7 +4,7 @@
 
 
 
- A mode of operation for conditions and effects
+A mode of operation for conditions and effects
 
 
 
