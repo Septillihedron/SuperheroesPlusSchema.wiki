@@ -27,9 +27,9 @@ Defaults to SELF
 
 
 
-### entityType - Required [EntityType](EntityType)
+### entityType - Required [EntityType](Other-Types/EntityType)
 
 
 
-### entity - Required [EntityType](EntityType)
+### entity - Required [EntityType](Other-Types/EntityType)
 

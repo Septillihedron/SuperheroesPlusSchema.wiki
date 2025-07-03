@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionList](ConditionList)
+### conditions - Optional [ConditionList](Other-Types/ConditionList)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### effects - Optional [EffectList](EffectList)
+### effects - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -52,7 +52,7 @@ Defaults to SELF
 
 
 
-### radius - Optional [Expression](Expression)
+### radius - Optional [Expression](Other-Types/Expression)
 
 
 

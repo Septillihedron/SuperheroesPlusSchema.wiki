@@ -23,9 +23,9 @@ Defaults to SELF
 
 
 
-### song - Optional [Song](Song)
+### song - Optional [Song](Other-Types/Song)
 
 
 
-### track - Optional [Song](Song)
+### track - Optional [Song](Other-Types/Song)
 

@@ -12,7 +12,7 @@
 
 
 
-### types - Optional Array of [PotionEffectType](PotionEffectType)
+### types - Optional Array of [PotionEffectType](Other-Types/PotionEffectType)
 
 
 
@@ -24,7 +24,7 @@ Defaults to []
 
 
 
-### causes - Optional Array of [EntityPotionEffectEvent.Cause](EntityPotionEffectEvent.Cause)
+### causes - Optional Array of [EntityPotionEffectEvent.Cause](Other-Types/EntityPotionEffectEvent.Cause)
 
 
 
@@ -32,7 +32,7 @@ The list of potion effect causes to check (ex. ARROW, BEACON)
 
 
 
-### actions - Optional Array of [EntityPotionEffectEvent.Action](EntityPotionEffectEvent.Action)
+### actions - Optional Array of [EntityPotionEffectEvent.Action](Other-Types/EntityPotionEffectEvent.Action)
 
 
 

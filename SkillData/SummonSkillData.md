@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -44,7 +44,7 @@ Defaults to true
 
 
 
-### entity - Optional [EntityType](EntityType)
+### entity - Optional [EntityType](Other-Types/EntityType)
 
 
 
@@ -52,7 +52,7 @@ Defaults to LIGHTNING_BOLT
 
 
 
-### action - Optional Array of [Action](Action)
+### action - Optional Array of [Action](Other-Types/Action)
 
 
 
@@ -92,7 +92,7 @@ Defaults to true
 
 
 
-### entityType - Optional [EntityType](EntityType)
+### entityType - Optional [EntityType](Other-Types/EntityType)
 
 
 

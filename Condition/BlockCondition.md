@@ -26,7 +26,7 @@ Defaults to LOCATION
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -34,7 +34,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -42,7 +42,7 @@ A list of effects that will run if this condition is false
 
 
 
-### allowedMaterials - Optional Array of [Material](Material)
+### allowedMaterials - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -54,7 +54,7 @@ Defaults to []
 
 
 
-### materials - Optional Array of [Material](Material)
+### materials - Optional Array of [Material](Other-Types/Material)
 
 
 

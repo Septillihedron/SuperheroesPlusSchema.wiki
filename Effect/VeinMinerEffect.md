@@ -26,7 +26,7 @@ Defaults to LOCATION
 
 
 
-### materials - Optional Array of [Material](Material)
+### materials - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -38,7 +38,7 @@ Defaults to []
 
 
 
-### delay - Optional [Duration](Duration)
+### delay - Optional [Duration](Other-Types/Duration)
 
 
 
@@ -74,7 +74,7 @@ Defaults to false
 
 
 
-### types - Optional Array of [Material](Material)
+### types - Optional Array of [Material](Other-Types/Material)
 
 
 

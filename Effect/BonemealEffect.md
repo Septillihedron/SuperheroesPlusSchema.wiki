@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### blockFaces - Optional Array of [BlockFace](BlockFace)
+### blockFaces - Optional Array of [BlockFace](Other-Types/BlockFace)
 
 
 

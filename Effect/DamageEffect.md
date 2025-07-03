@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### damage - Optional [Expression](Expression)
+### damage - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -39,7 +39,7 @@ Defaults to 5
 
 
 
-### damageCause - Optional [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### damageCause - Optional [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 

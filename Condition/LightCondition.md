@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -36,7 +36,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -68,7 +68,7 @@ Defaults to true
 
 
 
-### lightRange - Optional [RangeData](RangeData)
+### lightRange - Optional [RangeData](Other-Types/RangeData)
 
 
 
@@ -104,7 +104,7 @@ Defaults to true
 
 
 
-### light - Optional [RangeData](RangeData)
+### light - Optional [RangeData](Other-Types/RangeData)
 
 
 

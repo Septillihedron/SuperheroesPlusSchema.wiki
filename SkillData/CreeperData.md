@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to {}
 
 
 
-### fuse - Optional [Duration](Duration)
+### fuse - Optional [Duration](Other-Types/Duration)
 
 
 
@@ -60,7 +60,7 @@ Defaults to 2.5
 
 
 
-### slowfallDuration - Optional [Duration](Duration)
+### slowfallDuration - Optional [Duration](Other-Types/Duration)
 
 
 
@@ -84,7 +84,7 @@ Defaults to 2.5
 
 
 
-### slowfall_duration - Optional [Duration](Duration)
+### slowfall_duration - Optional [Duration](Other-Types/Duration)
 
 
 

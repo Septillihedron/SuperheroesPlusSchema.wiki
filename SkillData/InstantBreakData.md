@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### instantBreakable - Optional Array of [Material](Material)
+### instantBreakable - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -28,11 +28,11 @@ Defaults to []
 
 
 
-### breakUsing - Optional [Material](Material)
+### breakUsing - Optional [Material](Other-Types/Material)
 
 
 
-### blocks - Optional Array of [Material](Material)
+### blocks - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -40,5 +40,5 @@ Defaults to []
 
 
 
-### breakusing - Optional [Material](Material)
+### breakusing - Optional [Material](Other-Types/Material)
 

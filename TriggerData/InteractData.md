@@ -12,7 +12,7 @@
 
 
 
-### actions - Optional Array of [Action](Action)
+### actions - Optional Array of [Action](Other-Types/Action)
 
 
 

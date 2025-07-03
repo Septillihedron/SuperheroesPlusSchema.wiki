@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### item - Required [ItemStack](ItemStack)
+### item - Required [ItemStack](Other-Types/ItemStack)
 
 
 

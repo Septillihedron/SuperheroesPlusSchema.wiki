@@ -8,7 +8,7 @@
 
 
 
-### fuel - Optional [Material](Material)
+### fuel - Optional [Material](Other-Types/Material)
 
 
 
@@ -88,7 +88,7 @@ Defaults to []
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -100,5 +100,5 @@ Defaults to {}
 
 
 
-### block - Optional [BlockData](BlockData)
+### block - Optional [BlockData](Other-Types/BlockData)
 

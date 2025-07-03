@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -35,7 +35,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -43,7 +43,7 @@ A list of effects that will run if this condition is false
 
 
 
-### effect - Required [PotionEffectType](PotionEffectType)
+### effect - Required [PotionEffectType](Other-Types/PotionEffectType)
 
 
 
@@ -51,7 +51,7 @@ The type of potion to check. If not specified, it will check for any type of pot
 
 
 
-### potency - Optional [RangeData](RangeData)
+### potency - Optional [RangeData](Other-Types/RangeData)
 
 
 
@@ -63,7 +63,7 @@ Defaults to -Infinity - Infinity
 
 
 
-### duration - Optional [RangeData](RangeData)
+### duration - Optional [RangeData](Other-Types/RangeData)
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### type - Optional [Material](Material)
+### type - Optional [Material](Other-Types/Material)
 
 
 
@@ -24,7 +24,7 @@ Defaults to 1
 
 
 
-### metadata - Optional [ItemMetaData](ItemMetaData)
+### metadata - Optional [ItemMetaData](Other-Types/ItemMetaData)
 
 
 
@@ -36,7 +36,7 @@ Defaults to 1
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -48,7 +48,7 @@ Defaults to {}
 
 
 
-### tickDelay - Optional [Duration](Duration)
+### tickDelay - Optional [Duration](Other-Types/Duration)
 
 
 

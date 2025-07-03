@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### entityTypes - Optional Array of [EntityType](EntityType)
+### entityTypes - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 
@@ -28,7 +28,7 @@ Defaults to {}
 
 
 
-### entitytypes - Optional Array of [EntityType](EntityType)
+### entitytypes - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 

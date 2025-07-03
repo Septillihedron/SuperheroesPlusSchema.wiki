@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### cooldown - Optional [Duration](Duration)
+### cooldown - Optional [Duration](Other-Types/Duration)
 
 
 

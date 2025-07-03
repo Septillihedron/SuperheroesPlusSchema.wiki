@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -44,7 +44,7 @@ Defaults to 1
 
 
 
-### ammo - Optional [ItemComparisonData](ItemComparisonData)
+### ammo - Optional [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 
@@ -52,7 +52,7 @@ Defaults to {}
 
 
 
-### projectile - Optional [EntityType](EntityType)
+### projectile - Optional [EntityType](Other-Types/EntityType)
 
 
 
@@ -60,7 +60,7 @@ Defaults to SNOWBALL
 
 
 
-### actions - Optional Array of [Action](Action)
+### actions - Optional Array of [Action](Other-Types/Action)
 
 
 
@@ -92,7 +92,7 @@ Defaults to 3
 
 
 
-### item - Optional [ItemComparisonData](ItemComparisonData)
+### item - Optional [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 

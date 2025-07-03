@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,11 +20,11 @@ Defaults to {}
 
 
 
-### inputItem - Optional [ItemStack](ItemStack)
+### inputItem - Optional [ItemStack](Other-Types/ItemStack)
 
 
 
-### outputItem - Optional [ItemStack](ItemStack)
+### outputItem - Optional [ItemStack](Other-Types/ItemStack)
 
 
 

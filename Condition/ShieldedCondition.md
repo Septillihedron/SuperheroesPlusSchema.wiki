@@ -30,7 +30,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -38,7 +38,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 

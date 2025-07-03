@@ -39,7 +39,7 @@ Defaults to { type: \"FIREBALL\"}
 
 
 
-### velocity - Optional [Expression](Expression)
+### velocity - Optional [Expression](Other-Types/Expression)
 
 
 

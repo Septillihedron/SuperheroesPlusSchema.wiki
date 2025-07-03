@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### potionEffect - Required [PotionEffectData](PotionEffectData)
+### potionEffect - Required [PotionEffectData](Other-Types/PotionEffectData)
 
 
 
@@ -35,7 +35,7 @@ The potion effect
 
 
 
-### potion - Required [PotionEffectData](PotionEffectData)
+### potion - Required [PotionEffectData](Other-Types/PotionEffectData)
 
 
 

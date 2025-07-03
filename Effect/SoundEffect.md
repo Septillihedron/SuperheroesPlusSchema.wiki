@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### sound - Optional [SoundData](SoundData)
+### sound - Optional [SoundData](Other-Types/SoundData)
 
 
 

@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to {}
 
 
 
-### inputBlocks - Optional Array of [Material](Material)
+### inputBlocks - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -44,7 +44,7 @@ Defaults to []
 
 
 
-### outputBlock - Optional [Material](Material)
+### outputBlock - Optional [Material](Other-Types/Material)
 
 
 

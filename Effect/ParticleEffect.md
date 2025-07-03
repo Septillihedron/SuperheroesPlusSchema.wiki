@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### particleData - Required [ParticleData](ParticleData)
+### particleData - Required [ParticleData](Other-Types/ParticleData)
 
 
 

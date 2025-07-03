@@ -26,7 +26,7 @@ Defaults to OTHER
 
 
 
-### velocity - Optional [Expression](Expression)
+### velocity - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -38,7 +38,7 @@ Defaults to 1.0
 
 
 
-### damage - Optional [Expression](Expression)
+### damage - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -62,7 +62,7 @@ Defaults to { type: \"ARROW\"}
 
 
 
-### fireTicks - Optional [Expression](Expression)
+### fireTicks - Optional [Expression](Other-Types/Expression)
 
 
 

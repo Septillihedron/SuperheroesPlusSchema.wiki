@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to {}
 
 
 
-### actions - Optional Array of [Action](Action)
+### actions - Optional Array of [Action](Other-Types/Action)
 
 
 
@@ -60,7 +60,7 @@ Defaults to 1
 
 
 
-### teleportCause - Optional [PlayerTeleportEvent.TeleportCause](PlayerTeleportEvent.TeleportCause)
+### teleportCause - Optional [PlayerTeleportEvent.TeleportCause](Other-Types/PlayerTeleportEvent.TeleportCause)
 
 
 
@@ -68,11 +68,11 @@ Defaults to ENDER_PEARL
 
 
 
-### particle - Optional [ParticleData](ParticleData)
+### particle - Optional [ParticleData](Other-Types/ParticleData)
 
 
 
-### teleportItem - Optional [ItemComparisonData](ItemComparisonData)
+### teleportItem - Optional [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 
@@ -80,7 +80,7 @@ undocumented#
 
 
 
-### action - Optional Array of [Action](Action)
+### action - Optional Array of [Action](Other-Types/Action)
 
 
 

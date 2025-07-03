@@ -12,7 +12,7 @@
 
 
 
-### period - Optional [Duration](Duration)
+### period - Optional [Duration](Other-Types/Duration)
 
 
 

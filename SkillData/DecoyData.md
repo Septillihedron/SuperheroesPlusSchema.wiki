@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### color - Optional [Color](Color)
+### color - Optional [Color](Other-Types/Color)
 
 
 

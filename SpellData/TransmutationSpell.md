@@ -8,7 +8,7 @@
 
 
 
-### fuel - Optional [Material](Material)
+### fuel - Optional [Material](Other-Types/Material)
 
 
 
@@ -88,7 +88,7 @@ Defaults to []
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -100,7 +100,7 @@ Defaults to {}
 
 
 
-### transmutableBlocks - Optional Array of [Material](Material)
+### transmutableBlocks - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -108,7 +108,7 @@ Defaults to []
 
 
 
-### block - Optional [BlockData](BlockData)
+### block - Optional [BlockData](Other-Types/BlockData)
 
 
 
@@ -116,7 +116,7 @@ undocumented#
 
 
 
-### resultantBlock - Optional [BlockData](BlockData)
+### resultantBlock - Optional [BlockData](Other-Types/BlockData)
 
 
 

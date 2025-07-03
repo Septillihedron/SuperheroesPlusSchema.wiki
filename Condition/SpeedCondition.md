@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -35,7 +35,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -43,7 +43,7 @@ A list of effects that will run if this condition is false
 
 
 
-### speedRange - Optional [RangeData](RangeData)
+### speedRange - Optional [RangeData](Other-Types/RangeData)
 
 
 
@@ -51,7 +51,7 @@ The speed range to check againts
 
 
 
-### speed - Optional [RangeData](RangeData)
+### speed - Optional [RangeData](Other-Types/RangeData)
 
 
 

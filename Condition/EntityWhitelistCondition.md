@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -35,7 +35,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -55,7 +55,7 @@ Defaults to true
 
 
 
-### entities - Optional Array of [EntityType](EntityType)
+### entities - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 

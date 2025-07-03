@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to {}
 
 
 
-### hand - Optional [ItemStack](ItemStack)
+### hand - Optional [ItemStack](Other-Types/ItemStack)
 
 
 
@@ -84,7 +84,7 @@ Defaults to 0
 
 
 
-### item - Optional [ItemStack](ItemStack)
+### item - Optional [ItemStack](Other-Types/ItemStack)
 
 
 

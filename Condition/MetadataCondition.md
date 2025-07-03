@@ -8,7 +8,7 @@
 
 
 
-### value - Required [Expression](Expression)
+### value - Required [Expression](Other-Types/Expression)
 
 
 
@@ -16,7 +16,7 @@ The value to compare against
 
 
 
-### comparison - Optional [ComparisonCondition.Comparison](ComparisonCondition.Comparison)
+### comparison - Optional [ComparisonCondition.Comparison](Other-Types/ComparisonCondition.Comparison)
 
 
 
@@ -47,7 +47,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -55,7 +55,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 

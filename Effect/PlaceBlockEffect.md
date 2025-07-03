@@ -26,7 +26,7 @@ Defaults to LOCATION
 
 
 
-### blockData - Required [BlockData](BlockData)
+### blockData - Required [BlockData](Other-Types/BlockData)
 
 
 
@@ -46,7 +46,7 @@ Defaults to false
 
 
 
-### revertConditions - Optional [ConditionList](ConditionList)
+### revertConditions - Optional [ConditionList](Other-Types/ConditionList)
 
 
 
@@ -54,7 +54,7 @@ Defaults to {}
 
 
 
-### revertsAfter - Optional [Expression](Expression)
+### revertsAfter - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -62,5 +62,5 @@ Defaults to -1
 
 
 
-### block - Required [BlockData](BlockData)
+### block - Required [BlockData](Other-Types/BlockData)
 

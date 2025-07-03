@@ -8,7 +8,7 @@
 
 
 
-### type - Required [PotionEffectType](PotionEffectType)
+### type - Required [PotionEffectType](Other-Types/PotionEffectType)
 
 
 
@@ -44,7 +44,7 @@ Defaults to true
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -56,7 +56,7 @@ Defaults to {}
 
 
 
-### damageCauses - Optional Array of [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### damageCauses - Optional Array of [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 
@@ -64,7 +64,7 @@ Defaults to []
 
 
 
-### damageCause - Optional Array of [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### damageCause - Optional Array of [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 

@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### dropToNewDrop - Optional Mapping from [Material](Material) to [ItemStack](ItemStack)}
+### dropToNewDrop - Optional Mapping from [Material](Other-Types/Material) to [ItemStack](Other-Types/ItemStack)}
 
 
 
@@ -28,7 +28,7 @@ Defaults to {}
 
 
 
-### ignoredBlocks - Optional Array of [Material](Material)
+### ignoredBlocks - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -44,7 +44,7 @@ Defaults to false
 
 
 
-### convertMap - Optional Mapping from [Material](Material) to [ItemStack](ItemStack)}
+### convertMap - Optional Mapping from [Material](Other-Types/Material) to [ItemStack](Other-Types/ItemStack)}
 
 
 

@@ -27,5 +27,5 @@ Defaults to SELF
 
 
 
-### fireTicks - Optional [Expression](Expression)
+### fireTicks - Optional [Expression](Other-Types/Expression)
 

@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,15 +20,15 @@ Defaults to {}
 
 
 
-### attributes - Required Mapping from [Attribute](Attribute) to number}
+### attributes - Required Mapping from [Attribute](Other-Types/Attribute) to number}
 
 
 
-### equipmentSlot - Required [EquipmentSlotGroup](EquipmentSlotGroup)
+### equipmentSlot - Required [EquipmentSlotGroup](Other-Types/EquipmentSlotGroup)
 
 
 
-### operation - Required [AttributesData.Operation](AttributesData.Operation)
+### operation - Required [AttributesData.Operation](Other-Types/AttributesData.Operation)
 
 
 
@@ -36,7 +36,7 @@ Defaults to {}
 
 
 
-### equipment_slot - Required [EquipmentSlotGroup](EquipmentSlotGroup)
+### equipment_slot - Required [EquipmentSlotGroup](Other-Types/EquipmentSlotGroup)
 
 
 

@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### message - Optional [ExpressiveMessage](ExpressiveMessage)
+### message - Optional [ExpressiveMessage](Other-Types/ExpressiveMessage)
 
 
 

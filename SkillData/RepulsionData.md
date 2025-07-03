@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to 5.0
 
 
 
-### blacklist - Optional Array of [EntityType](EntityType)
+### blacklist - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 
@@ -44,7 +44,7 @@ Defaults to []
 
 
 
-### entityBlacklist - Optional Array of [EntityType](EntityType)
+### entityBlacklist - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 

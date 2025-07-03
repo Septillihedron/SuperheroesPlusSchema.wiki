@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionList](ConditionList)
+### conditions - Optional [ConditionList](Other-Types/ConditionList)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### effects - Optional [EffectList](EffectList)
+### effects - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -53,7 +53,7 @@ Defaults to SELF
 
 
 
-### ticksDelay - Optional [Duration](Duration)
+### ticksDelay - Optional [Duration](Other-Types/Duration)
 
 
 
@@ -65,7 +65,7 @@ Defaults to 20.0
 
 
 
-### delay - Optional [Duration](Duration)
+### delay - Optional [Duration](Other-Types/Duration)
 
 
 

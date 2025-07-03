@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -44,7 +44,7 @@ Defaults to false
 
 
 
-### blocks - Optional Array of [Material](Material)
+### blocks - Optional Array of [Material](Other-Types/Material)
 
 
 

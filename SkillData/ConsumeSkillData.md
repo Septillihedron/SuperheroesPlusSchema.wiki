@@ -8,7 +8,7 @@
 
 
 
-### type - Required [PotionEffectType](PotionEffectType)
+### type - Required [PotionEffectType](Other-Types/PotionEffectType)
 
 
 
@@ -44,7 +44,7 @@ Defaults to true
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -56,7 +56,7 @@ Defaults to {}
 
 
 
-### material - Optional [Material](Material)
+### material - Optional [Material](Other-Types/Material)
 
 
 

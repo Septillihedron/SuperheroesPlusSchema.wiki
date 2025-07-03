@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### horizontalVelocity - Optional [Expression](Expression)
+### horizontalVelocity - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -39,7 +39,7 @@ Defaults to 0
 
 
 
-### verticalVelocity - Optional [Expression](Expression)
+### verticalVelocity - Optional [Expression](Other-Types/Expression)
 
 
 

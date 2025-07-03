@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### entities - Optional Array of [EntityType](EntityType)
+### entities - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 
@@ -28,7 +28,7 @@ Defaults to []
 
 
 
-### causes - Optional Array of [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### causes - Optional Array of [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 

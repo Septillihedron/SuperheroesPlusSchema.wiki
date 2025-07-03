@@ -51,7 +51,7 @@ Defaults to true
 
 
 
-### duration - Optional [Duration](Duration)
+### duration - Optional [Duration](Other-Types/Duration)
 
 
 

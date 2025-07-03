@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionList](ConditionList)
+### conditions - Optional [ConditionList](Other-Types/ConditionList)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### effects - Optional [EffectList](EffectList)
+### effects - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -51,7 +51,7 @@ Defaults to SELF
 
 
 
-### slot - Optional [InventorySlot](InventorySlot)
+### slot - Optional [InventorySlot](Other-Types/InventorySlot)
 
 
 
@@ -63,7 +63,7 @@ Defaults to HAND
 
 
 
-### equipmentSlot - Optional [InventorySlot](InventorySlot)
+### equipmentSlot - Optional [InventorySlot](Other-Types/InventorySlot)
 
 
 

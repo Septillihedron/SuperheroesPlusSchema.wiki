@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### types - Optional Array of [PotionEffectType](PotionEffectType)
+### types - Optional Array of [PotionEffectType](Other-Types/PotionEffectType)
 
 
 

@@ -26,7 +26,7 @@ Defaults to OTHER
 
 
 
-### durationInTicks - Optional [Expression](Expression)
+### durationInTicks - Optional [Expression](Other-Types/Expression)
 
 
 
@@ -38,7 +38,7 @@ Defaults to -1
 
 
 
-### blockToPlace - Optional [Material](Material)
+### blockToPlace - Optional [Material](Other-Types/Material)
 
 
 
@@ -50,7 +50,7 @@ Defaults to COBWEB
 
 
 
-### duration - Required [Expression](Expression)
+### duration - Required [Expression](Other-Types/Expression)
 
 
 

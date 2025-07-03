@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -36,7 +36,7 @@ Defaults to false
 
 
 
-### blocksToPlace - Optional Array of [Material](Material)
+### blocksToPlace - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -44,7 +44,7 @@ Defaults to []
 
 
 
-### blocksToReplace - Optional Array of [Material](Material)
+### blocksToReplace - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -52,11 +52,11 @@ Defaults to []
 
 
 
-### blockRayMode - Optional [BlockRayMode](BlockRayMode)
+### blockRayMode - Optional [BlockRayMode](Other-Types/BlockRayMode)
 
 
 
-### revertsAfter - Optional [Duration](Duration)
+### revertsAfter - Optional [Duration](Other-Types/Duration)
 
 
 

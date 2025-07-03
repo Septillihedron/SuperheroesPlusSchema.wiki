@@ -8,7 +8,7 @@
 
 
 
-### mode - Optional [Mode](Mode)
+### mode - Optional [Mode](Other-Types/Mode)
 
 
 
@@ -20,7 +20,7 @@ Defaults to ALL
 
 
 
-### operation - Optional [ModifyEffect.Operation](ModifyEffect.Operation)
+### operation - Optional [ModifyEffect.Operation](Other-Types/ModifyEffect.Operation)
 
 
 
@@ -32,7 +32,7 @@ Defaults to SET
 
 
 
-### value - Optional [Expression](Expression)
+### value - Optional [Expression](Other-Types/Expression)
 
 
 

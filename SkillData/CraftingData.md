@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,9 +20,9 @@ Defaults to {}
 
 
 
-### shapeless - Required [ShapelessRecipeData](ShapelessRecipeData)
+### shapeless - Required [ShapelessRecipeData](Other-Types/ShapelessRecipeData)
 
 
 
-### shaped - Required [ShapedRecipeData](ShapedRecipeData)
+### shaped - Required [ShapedRecipeData](Other-Types/ShapedRecipeData)
 

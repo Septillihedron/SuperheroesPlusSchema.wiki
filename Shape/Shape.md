@@ -18,5 +18,5 @@ Differentiator: type
 | HEART |  | [Heart](Shape/Heart) |
 | HELIX |  | [Helix](Shape/Helix) |
 | POINT |  | [Point](Shape/Point) |
-| WINGS |  | [Wings](Wings) |
+| WINGS |  | [Wings](Other-Types/Wings) |
 | WISP |  | [Wisp](Shape/Wisp) |

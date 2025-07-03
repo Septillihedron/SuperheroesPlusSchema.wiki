@@ -12,7 +12,7 @@ Defaults to {}
 
 
 
-### operation - Optional [ModifyEffect.Operation](ModifyEffect.Operation)
+### operation - Optional [ModifyEffect.Operation](Other-Types/ModifyEffect.Operation)
 
 
 
@@ -24,7 +24,7 @@ Defaults to SET
 
 
 
-### value - Optional [Expression](Expression)
+### value - Optional [Expression](Other-Types/Expression)
 
 
 

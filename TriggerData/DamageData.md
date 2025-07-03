@@ -12,7 +12,7 @@
 
 
 
-### damageCauses - Optional Array of [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### damageCauses - Optional Array of [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 
@@ -20,7 +20,7 @@ The causes of damage. Defaults to all damage causes
 
 
 
-### causes - Optional Array of [EntityDamageEvent.DamageCause](EntityDamageEvent.DamageCause)
+### causes - Optional Array of [EntityDamageEvent.DamageCause](Other-Types/EntityDamageEvent.DamageCause)
 
 
 

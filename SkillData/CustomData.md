@@ -8,7 +8,7 @@
 
 
 
-### conditions - Required [ConditionList](ConditionList)
+### conditions - Required [ConditionList](Other-Types/ConditionList)
 
 
 
@@ -20,5 +20,5 @@
 
 
 
-### effects - Required [EffectList](EffectList)
+### effects - Required [EffectList](Other-Types/EffectList)
 

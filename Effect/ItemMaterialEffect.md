@@ -26,7 +26,7 @@ Defaults to ITEM
 
 
 
-### material - Optional [Material](Material)
+### material - Optional [Material](Other-Types/Material)
 
 
 

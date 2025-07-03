@@ -8,7 +8,7 @@
 
 
 
-### mode - Optional [Mode](Mode)
+### mode - Optional [Mode](Other-Types/Mode)
 
 
 
@@ -20,7 +20,7 @@ Defaults to ALL
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -28,7 +28,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -36,7 +36,7 @@ A list of effects that will run if this condition is false
 
 
 
-### conditions - Optional [ConditionList](ConditionList)
+### conditions - Optional [ConditionList](Other-Types/ConditionList)
 
 
 

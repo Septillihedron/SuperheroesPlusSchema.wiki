@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -68,7 +68,7 @@ Defaults to 1
 
 
 
-### explodable - Optional Array of [EntityType](EntityType)
+### explodable - Optional Array of [EntityType](Other-Types/EntityType)
 
 
 

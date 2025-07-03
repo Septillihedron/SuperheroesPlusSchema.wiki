@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -60,7 +60,7 @@ Defaults to <player> has had their power reinstated!
 
 
 
-### duration - Optional [Duration](Duration)
+### duration - Optional [Duration](Other-Types/Duration)
 
 
 

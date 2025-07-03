@@ -8,7 +8,7 @@
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -20,7 +20,7 @@ Defaults to {}
 
 
 
-### blocksToPlace - Optional Array of [Material](Material)
+### blocksToPlace - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -28,7 +28,7 @@ Defaults to []
 
 
 
-### blocksToReplace - Optional Array of [Material](Material)
+### blocksToReplace - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -36,7 +36,7 @@ Defaults to []
 
 
 
-### blocksToPlaceOn - Optional Array of [Material](Material)
+### blocksToPlaceOn - Optional Array of [Material](Other-Types/Material)
 
 
 
@@ -84,7 +84,7 @@ Defaults to true
 
 
 
-### revertsAfter - Optional [Duration](Duration)
+### revertsAfter - Optional [Duration](Other-Types/Duration)
 
 
 

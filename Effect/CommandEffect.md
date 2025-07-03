@@ -27,7 +27,7 @@ Defaults to SELF
 
 
 
-### executor - Optional [CommandEffect.Executor](CommandEffect.Executor)
+### executor - Optional [CommandEffect.Executor](Other-Types/CommandEffect.Executor)
 
 
 
@@ -39,7 +39,7 @@ Defaults to CONSOLE
 
 
 
-### commands - Optional Array of [ExpressiveMessage](ExpressiveMessage)
+### commands - Optional Array of [ExpressiveMessage](Other-Types/ExpressiveMessage)
 
 
 

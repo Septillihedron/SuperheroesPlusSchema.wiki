@@ -24,7 +24,7 @@ Defaults to You have <currentcooldown> seconds remaining before you can use the 
 
 
 
-### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+### conditions - Optional [ConditionListWrapper](Other-Types/ConditionListWrapper)
 
 
 
@@ -60,7 +60,7 @@ Defaults to 1.0
 
 
 
-### item - Optional [ItemComparisonData](ItemComparisonData)
+### item - Optional [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 
@@ -68,13 +68,13 @@ Defaults to {}
 
 
 
-### shootSound - Optional [SoundData](SoundData)
+### shootSound - Optional [SoundData](Other-Types/SoundData)
 
 
 
-### trailParticle - Optional [ParticleData](ParticleData)
+### trailParticle - Optional [ParticleData](Other-Types/ParticleData)
 
 
 
-### hitParticle - Optional [ParticleData](ParticleData)
+### hitParticle - Optional [ParticleData](Other-Types/ParticleData)
 

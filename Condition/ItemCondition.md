@@ -28,7 +28,7 @@ Defaults to SELF
 
 
 
-### otherwise - Optional [EffectList](EffectList)
+### otherwise - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -36,7 +36,7 @@ A list of effects that will run if this condition is false
 
 
 
-### else - Optional [EffectList](EffectList)
+### else - Optional [EffectList](Other-Types/EffectList)
 
 
 
@@ -44,7 +44,7 @@ A list of effects that will run if this condition is false
 
 
 
-### itemComparison - Required [ItemComparisonData](ItemComparisonData)
+### itemComparison - Required [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 
@@ -52,7 +52,7 @@ The item to check against
 
 
 
-### slot - Optional [InventorySlot](InventorySlot)
+### slot - Optional [InventorySlot](Other-Types/InventorySlot)
 
 
 
@@ -64,7 +64,7 @@ Defaults to HAND
 
 
 
-### item - Required [ItemComparisonData](ItemComparisonData)
+### item - Required [ItemComparisonData](Other-Types/ItemComparisonData)
 
 
 
