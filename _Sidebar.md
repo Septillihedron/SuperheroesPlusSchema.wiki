@@ -1,3 +1,110 @@
+# SkillData
+
+* ATTRIBUTE: [AttributeSkillData](AttributeSkillData)
+* AURA: [AuraData](AuraData)
+* BEASTCONTROL: [BeastControlData](BeastControlData)
+* BLOCK_SPELL: [PlaceBlockSpell](PlaceBlockSpell)
+* BLOCKDROPS: [BlockDropsData](BlockDropsData)
+* BLOCKRAY: [BlockRayData](BlockRayData)
+* CLIMB: [ClimbData](ClimbData)
+* CONSUME: [ConsumeSkillData](ConsumeSkillData)
+* CONVERTBLOCK: [ConvertBlockData](ConvertBlockData)
+* CONVERTDROPS: [ConvertDropsData](ConvertDropsData)
+* CONVERTITEM: [ConvertItemData](ConvertItemData)
+* CRAFTING: [CraftingData](CraftingData)
+* CREEPER: [CreeperData](CreeperData)
+* CUSTOM: [CustomData](CustomData)
+* CUSTOM_SPELL: [CustomSpell](CustomSpell)
+* DAMAGEMODIFIER: [DamageModifierData](DamageModifierData)
+* DAMAGEPOTION: [DamagePotionData](DamagePotionData)
+* DAMAGERESISTANCE: [DamageResistanceData](DamageResistanceData)
+* DECOY: [DecoyData](DecoyData)
+* EGGLAYER: [EggLayerData](EggLayerData)
+* ERASER: [EraserData](EraserData)
+* EXPLOSION_SPELL: [ExplosionSpell](ExplosionSpell)
+* FANGS_SPELL: [FangsSpell](FangsSpell)
+* FLIGHT: [BlankData](BlankData)
+* GIVEITEM: [GiveItemData](GiveItemData)
+* GUN: [GunData](GunData)
+* HEARTSTEAL: [HeartStealData](HeartStealData)
+* INSTANTBREAK: [InstantBreakData](InstantBreakData)
+* KILLPOTION: [KillPotionData](KillPotionData)
+* LIFESTEAL: [LifestealData](LifestealData)
+* LIGHT: [LightSkillData](LightSkillData)
+* LIGHTNING_SPELL: [LightningSpell](LightningSpell)
+* NOHUNGER: [NoHungerData](NoHungerData)
+* OHKO: [OHKOData](OHKOData)
+* PHASE: [PhaseData](PhaseData)
+* PICKPOCKET: [PickpocketData](PickpocketData)
+* POTIONEFFECT: [PotionEffectSkillData](PotionEffectSkillData)
+* POTIONGIFTER: [PotionGifterSkillData](PotionGifterSkillData)
+* PROJECTILE_SPELL: [LaunchProjectileSpell](LaunchProjectileSpell)
+* REMOTEDETONATION: [RemoteDetonationData](RemoteDetonationData)
+* REPULSION: [RepulsionData](RepulsionData)
+* SHIELD: [ShieldData](ShieldData)
+* SLAM: [SlamData](SlamData)
+* SLIME: [SlimeData](SlimeData)
+* SNEAK: [SneakData](SneakData)
+* SNEAKINGPOTION: [SneakingPotionData](SneakingPotionData)
+* STRONGMAN: [StrongmanData](StrongmanData)
+* SUMMON: [SummonSkillData](SummonSkillData)
+* TELEPORT: [TeleportData](TeleportData)
+* THROWER: [ThrowerData](ThrowerData)
+* TRANSMUTATION_SPELL: [TransmutationSpell](TransmutationSpell)
+* WALKER: [WalkerData](WalkerData)
+* WEATHERDAMAGE: [WeatherDamageData](WeatherDamageData)
+
+
+# SpellData
+
+* BLOCK_SPELL: [PlaceBlockSpell](PlaceBlockSpell)
+* CUSTOM_SPELL: [CustomSpell](CustomSpell)
+* EXPLOSION_SPELL: [ExplosionSpell](ExplosionSpell)
+* FANGS_SPELL: [FangsSpell](FangsSpell)
+* LIGHTNING_SPELL: [LightningSpell](LightningSpell)
+* PROJECTILE_SPELL: [LaunchProjectileSpell](LaunchProjectileSpell)
+* TRANSMUTATION_SPELL: [TransmutationSpell](TransmutationSpell)
+
+# TriggerData
+
+* BECOMEVEHICLE: No extra data
+* BLOCKBREAK: No extra data
+* CHANGEMAINHAND: No extra data
+* COMBAT: No extra data
+* CONSUME: No extra data
+* DAMAGEDBYENTITY: No extra data
+* DAMAGEDENTITY: No extra data
+* DEATH: No extra data
+* ENTERVEHICLE: No extra data
+* EQUIPARMOR: No extra data
+* EXITVEHICLE: No extra data
+* INTERACTENTITY: No extra data
+* KILL: No extra data
+* LAUNCHPROJECTILE: No extra data
+* MOVE: No extra data
+* PLAYERJOIN: No extra data
+* PLAYERJUMP: No extra data
+* PLAYERQUIT: No extra data
+* PROJECTILEHIT: No extra data
+* RIPTIDE: No extra data
+* SNEAK: No extra data
+* SPAWN: No extra data
+* SPRINT: No extra data
+* SWAPHANDS: No extra data
+* TAME: No extra data
+* TARGET: No extra data
+* TARGETED: No extra data
+* TOGGLEGLIDE: No extra data
+* TOTEM: No extra data
+* DAMAGED: [DamageData](DamageData)
+* DAMAGEDBYPROJECTILE: [ProjectileData](ProjectileData)
+* DAMAGEDENTITYWITHPROJECTILE: [ProjectileData](ProjectileData)
+* GAINEDHERO: [TriggerData](TriggerData)
+* INTERACT: [InteractData](InteractData)
+* LOOP: [LoopData](LoopData)
+* LOSTHERO: [TriggerData](TriggerData)
+* POTIONEFFECT: [PotionEffectTriggerData](PotionEffectTriggerData)
+* PROJECTILECOMBAT: [ProjectileData](ProjectileData)
 
 
 # Condition
@@ -108,36 +215,16 @@
 * WEB: [BlockEntityEffect](BlockEntityEffect)
 * WRAPPER: [WrapperEffect](WrapperEffect)
 
+# Particle Shape
 
-# EntityComponent
-
-* /[AbstractHorse](AbstractHorse)/: [AbstractHorseComponent](AbstractHorseComponent)
-* /[Ageable](Ageable)/: [AgeableComponent](AgeableComponent)
-* /[Arrow](Arrow)/: [ArrowComponent](ArrowComponent)
-* /[Axolotl](Axolotl)/: [AxolotlComponent](AxolotlComponent)
-* /[ChestedHorse](ChestedHorse)/: [ChestedHorseComponent](ChestedHorseComponent)
-* /[Colorable](Colorable)/: [ColorableComponent](ColorableComponent)
-* /[Creeper](Creeper)/: [CreeperComponent](CreeperComponent)
-* /[ExperienceOrb](ExperienceOrb)/: [ExperienceOrbComponent](ExperienceOrbComponent)
-* /[Explosive](Explosive)/: [ExplosiveComponent](ExplosiveComponent)
-* /[FallingBlock](FallingBlock)/: [FallingBlockComponent](FallingBlockComponent)
-* /[Hoglin](Hoglin)/: [ZombifiableComponent](ZombifiableComponent)
-* /[Horse](Horse)/: [HorseComponent](HorseComponent)
-* /[Item](Item)/: [DroppedItemComponent](DroppedItemComponent)
-* /[LivingEntity](LivingEntity)/: [LivingEntityComponent](LivingEntityComponent)
-* /[Llama](Llama)/: [LlamaComponent](LlamaComponent)
-* /[Phantom](Phantom)/: [SizeComponent](SizeComponent)
-* /[PiglinAbstract](PiglinAbstract)/: [ZombifiableComponent](ZombifiableComponent)
-* /[Rabbit](Rabbit)/: [RabbitComponent](RabbitComponent)
-* /[Slime](Slime)/: [SizeComponent](SizeComponent)
-* /[SpectralArrow](SpectralArrow)/: [SpectralArrowComponent](SpectralArrowComponent)
-* /[ThrowableProjectile](ThrowableProjectile)/: [ThrowableProjectileComponent](ThrowableProjectileComponent)
-* /[ThrownPotion](ThrownPotion)/: [PotionEntityComponent](PotionEntityComponent)
-* /[TNTPrimed](TNTPrimed)/: [PrimedTntComponent](PrimedTntComponent)
-* /[Trident](Trident)/: [AbstractArrowComponent](AbstractArrowComponent)
-* /[WitherSkull](WitherSkull)/: [WitherSkullComponent](WitherSkullComponent)
-* /[Wolf](Wolf)/: [WolfComponent](WolfComponent)
-
+* EARS: [Ears](Ears)
+* FAIRY_WINGS: [FairyWings](FairyWings)
+* HALO: [Halo](Halo)
+* HEART: [Heart](Heart)
+* HELIX: [Helix](Helix)
+* POINT: [Point](Point)
+* WINGS: [Wings](Wings)
+* WISP: [Wisp](Wisp)
 
 # EntityData
 
@@ -166,125 +253,3 @@
 * /[Trident](Trident)/: [AbstractArrowComponent](AbstractArrowComponent)
 * /[WitherSkull](WitherSkull)/: [WitherSkullComponent](WitherSkullComponent)
 * /[Wolf](Wolf)/: [WolfComponent](WolfComponent)
-
-
-# Shape
-
-* EARS: [Ears](Ears)
-* FAIRY_WINGS: [FairyWings](FairyWings)
-* HALO: [Halo](Halo)
-* HEART: [Heart](Heart)
-* HELIX: [Helix](Helix)
-* POINT: [Point](Point)
-* WINGS: [Wings](Wings)
-* WISP: [Wisp](Wisp)
-
-
-# SkillData
-
-* ATTRIBUTE: [AttributeSkillData](AttributeSkillData)
-* AURA: [AuraData](AuraData)
-* BEASTCONTROL: [BeastControlData](BeastControlData)
-* BLOCK_SPELL: [PlaceBlockSpell](PlaceBlockSpell)
-* BLOCKDROPS: [BlockDropsData](BlockDropsData)
-* BLOCKRAY: [BlockRayData](BlockRayData)
-* CLIMB: [ClimbData](ClimbData)
-* CONSUME: [ConsumeSkillData](ConsumeSkillData)
-* CONVERTBLOCK: [ConvertBlockData](ConvertBlockData)
-* CONVERTDROPS: [ConvertDropsData](ConvertDropsData)
-* CONVERTITEM: [ConvertItemData](ConvertItemData)
-* CRAFTING: [CraftingData](CraftingData)
-* CREEPER: [CreeperData](CreeperData)
-* CUSTOM: [CustomData](CustomData)
-* CUSTOM_SPELL: [CustomSpell](CustomSpell)
-* DAMAGEMODIFIER: [DamageModifierData](DamageModifierData)
-* DAMAGEPOTION: [DamagePotionData](DamagePotionData)
-* DAMAGERESISTANCE: [DamageResistanceData](DamageResistanceData)
-* DECOY: [DecoyData](DecoyData)
-* EGGLAYER: [EggLayerData](EggLayerData)
-* ERASER: [EraserData](EraserData)
-* EXPLOSION_SPELL: [ExplosionSpell](ExplosionSpell)
-* FANGS_SPELL: [FangsSpell](FangsSpell)
-* FLIGHT: [BlankData](BlankData)
-* GIVEITEM: [GiveItemData](GiveItemData)
-* GUN: [GunData](GunData)
-* HEARTSTEAL: [HeartStealData](HeartStealData)
-* INSTANTBREAK: [InstantBreakData](InstantBreakData)
-* KILLPOTION: [KillPotionData](KillPotionData)
-* LIFESTEAL: [LifestealData](LifestealData)
-* LIGHT: [LightSkillData](LightSkillData)
-* LIGHTNING_SPELL: [LightningSpell](LightningSpell)
-* NOHUNGER: [NoHungerData](NoHungerData)
-* OHKO: [OHKOData](OHKOData)
-* PHASE: [PhaseData](PhaseData)
-* PICKPOCKET: [PickpocketData](PickpocketData)
-* POTIONEFFECT: [PotionEffectSkillData](PotionEffectSkillData)
-* POTIONGIFTER: [PotionGifterSkillData](PotionGifterSkillData)
-* PROJECTILE_SPELL: [LaunchProjectileSpell](LaunchProjectileSpell)
-* REMOTEDETONATION: [RemoteDetonationData](RemoteDetonationData)
-* REPULSION: [RepulsionData](RepulsionData)
-* SHIELD: [ShieldData](ShieldData)
-* SLAM: [SlamData](SlamData)
-* SLIME: [SlimeData](SlimeData)
-* SNEAK: [SneakData](SneakData)
-* SNEAKINGPOTION: [SneakingPotionData](SneakingPotionData)
-* STRONGMAN: [StrongmanData](StrongmanData)
-* SUMMON: [SummonSkillData](SummonSkillData)
-* TELEPORT: [TeleportData](TeleportData)
-* THROWER: [ThrowerData](ThrowerData)
-* TRANSMUTATION_SPELL: [TransmutationSpell](TransmutationSpell)
-* WALKER: [WalkerData](WalkerData)
-* WEATHERDAMAGE: [WeatherDamageData](WeatherDamageData)
-
-
-# SpellData
-
-* BLOCK_SPELL: [PlaceBlockSpell](PlaceBlockSpell)
-* CUSTOM_SPELL: [CustomSpell](CustomSpell)
-* EXPLOSION_SPELL: [ExplosionSpell](ExplosionSpell)
-* FANGS_SPELL: [FangsSpell](FangsSpell)
-* LIGHTNING_SPELL: [LightningSpell](LightningSpell)
-* PROJECTILE_SPELL: [LaunchProjectileSpell](LaunchProjectileSpell)
-* TRANSMUTATION_SPELL: [TransmutationSpell](TransmutationSpell)
-
-
-# TriggerData
-
-* BECOMEVEHICLE: No extra data
-* BLOCKBREAK: No extra data
-* CHANGEMAINHAND: No extra data
-* COMBAT: No extra data
-* CONSUME: No extra data
-* DAMAGEDBYENTITY: No extra data
-* DAMAGEDENTITY: No extra data
-* DEATH: No extra data
-* ENTERVEHICLE: No extra data
-* EQUIPARMOR: No extra data
-* EXITVEHICLE: No extra data
-* INTERACTENTITY: No extra data
-* KILL: No extra data
-* LAUNCHPROJECTILE: No extra data
-* MOVE: No extra data
-* PLAYERJOIN: No extra data
-* PLAYERJUMP: No extra data
-* PLAYERQUIT: No extra data
-* PROJECTILEHIT: No extra data
-* RIPTIDE: No extra data
-* SNEAK: No extra data
-* SPAWN: No extra data
-* SPRINT: No extra data
-* SWAPHANDS: No extra data
-* TAME: No extra data
-* TARGET: No extra data
-* TARGETED: No extra data
-* TOGGLEGLIDE: No extra data
-* TOTEM: No extra data
-* DAMAGED: [DamageData](DamageData)
-* DAMAGEDBYPROJECTILE: [ProjectileData](ProjectileData)
-* DAMAGEDENTITYWITHPROJECTILE: [ProjectileData](ProjectileData)
-* GAINEDHERO: [TriggerData](TriggerData)
-* INTERACT: [InteractData](InteractData)
-* LOOP: [LoopData](LoopData)
-* LOSTHERO: [TriggerData](TriggerData)
-* POTIONEFFECT: [PotionEffectTriggerData](PotionEffectTriggerData)
-* PROJECTILECOMBAT: [ProjectileData](ProjectileData)
