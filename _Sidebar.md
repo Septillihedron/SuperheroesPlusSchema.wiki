@@ -1,4 +1,6 @@
-# SkillData
+
+
+# [SkillData](SkillData)
 
 * ATTRIBUTE: [AttributeSkillData](AttributeSkillData)
 * AURA: [AuraData](AuraData)
@@ -55,7 +57,7 @@
 * WEATHERDAMAGE: [WeatherDamageData](WeatherDamageData)
 
 
-# SpellData
+# [SpellData](SpellData)
 
 * BLOCK_SPELL: [PlaceBlockSpell](PlaceBlockSpell)
 * CUSTOM_SPELL: [CustomSpell](CustomSpell)
@@ -65,7 +67,8 @@
 * PROJECTILE_SPELL: [LaunchProjectileSpell](LaunchProjectileSpell)
 * TRANSMUTATION_SPELL: [TransmutationSpell](TransmutationSpell)
 
-# TriggerData
+
+# [TriggerData](TriggerData)
 
 * BECOMEVEHICLE: No extra data
 * BLOCKBREAK: No extra data
@@ -107,7 +110,7 @@
 * PROJECTILECOMBAT: [ProjectileData](ProjectileData)
 
 
-# Condition
+# [Condition](Condition)
 
 * BIOME: [BiomeCondition](BiomeCondition)
 * BLOCK: [BlockCondition](BlockCondition)
@@ -149,7 +152,7 @@
 * WRAPPER: [WrapperCondition](WrapperCondition)
 
 
-# Effect
+# [Effect](Effect)
 
 * ACTIONBAR: [ActionBarEffect](ActionBarEffect)
 * AOE: [AOE](AOE)
@@ -215,7 +218,8 @@
 * WEB: [BlockEntityEffect](BlockEntityEffect)
 * WRAPPER: [WrapperEffect](WrapperEffect)
 
-# Particle Shape
+
+# [Shape](Shape)
 
 * EARS: [Ears](Ears)
 * FAIRY_WINGS: [FairyWings](FairyWings)
@@ -226,7 +230,8 @@
 * WINGS: [Wings](Wings)
 * WISP: [Wisp](Wisp)
 
-# EntityData
+
+# [EntityData](EntityData)
 
 * /[AbstractHorse](AbstractHorse)/: [AbstractHorseComponent](AbstractHorseComponent)
 * /[Ageable](Ageable)/: [AgeableComponent](AgeableComponent)
