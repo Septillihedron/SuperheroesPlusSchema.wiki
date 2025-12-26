@@ -4,6 +4,10 @@
 
 
 
+Checks if the world that the user is in has a storm
+
+
+
 Defaults to {}
 
 

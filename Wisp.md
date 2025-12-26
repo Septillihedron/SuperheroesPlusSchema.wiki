@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### radius - Optional number
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to 0.5
 
 
 
+TODO
+
+
+
 Defaults to 1
 
 
 
 ### waveFrequency - Optional number
+
+
+
+TODO
 
 
 
@@ -36,11 +52,19 @@ Defaults to 1
 
 
 
+TODO
+
+
+
 Defaults to 2
 
 
 
 ### wave_frequency - Optional number
+
+
+
+TODO
 
 
 

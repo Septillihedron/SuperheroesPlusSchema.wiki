@@ -4,6 +4,10 @@
 
 
 
+Modifies an attribute owned by the user or target entity
+
+
+
 ## Properties
 
 
@@ -55,5 +59,5 @@ Defaults to SELF
 
 
 
-The attribute to modify. The name of the attribute should exclude the \"GENERIC_\" prefix
+The attribute to modify. The name of the attribute should exclude the "GENERIC_" prefix
 

@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### color - Optional [Horse.Color](Horse.Color)
+
+
+
+TODO
 
 
 
@@ -21,6 +33,10 @@ Defaults to CHESTNUT
 
 
 ### style - Optional [Horse.Style](Horse.Style)
+
+
+
+TODO
 
 
 

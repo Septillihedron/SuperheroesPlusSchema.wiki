@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### spread - Optional number
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 Defaults to 0
 
 
 
 ### offset - Optional number
+
+
+
+TODO
 
 
 

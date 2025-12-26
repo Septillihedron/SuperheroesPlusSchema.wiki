@@ -4,6 +4,10 @@
 
 
 
+Checks if the size of the user or target entity is in the range (for slimes, magma cubes, and phantoms)
+
+
+
 ## Properties
 
 

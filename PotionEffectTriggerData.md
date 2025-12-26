@@ -4,11 +4,19 @@
 
 
 
+Triggers when a potion effect is applied to the user
+
+
+
 ## Properties
 
 
 
 ### type - Required string
+
+
+
+TODO
 
 
 

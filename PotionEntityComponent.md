@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### potion - Optional [ItemStack](ItemStack)
+
+
+
+TODO
 
 
 

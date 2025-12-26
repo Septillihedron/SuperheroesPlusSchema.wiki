@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### fuse - Optional integer
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to 30
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
@@ -28,11 +40,19 @@ Defaults to false
 
 
 
+TODO
+
+
+
 Defaults to 3
 
 
 
 ### powered - Optional boolean
+
+
+
+TODO
 
 
 

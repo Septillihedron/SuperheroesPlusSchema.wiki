@@ -4,6 +4,10 @@
 
 
 
+Applies an acceleration to the user or the target entity based on the direction the entity is looking
+
+
+
 ## Properties
 
 

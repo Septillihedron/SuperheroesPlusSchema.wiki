@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### height - Optional number
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to 0.2
 
 
 
+TODO
+
+
+
 Defaults to 0.05
 
 
@@ -28,11 +40,19 @@ Defaults to 0.05
 
 
 
+TODO
+
+
+
 Defaults to 1
 
 
 
 ### spread - Optional number
+
+
+
+TODO
 
 
 

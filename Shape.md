@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 Differentiator: type
 
 
@@ -12,11 +16,11 @@ Differentiator: type
 
 | type | Description | Subtype |
 | - | - | - |
-| EARS |  | [Ears](Ears) |
-| FAIRY_WINGS |  | [FairyWings](FairyWings) |
-| HALO |  | [Halo](Halo) |
-| HEART |  | [Heart](Heart) |
-| HELIX |  | [Helix](Helix) |
-| POINT |  | [Point](Point) |
-| WINGS |  | [Wings](Wings) |
-| WISP |  | [Wisp](Wisp) |
+| EARS | TODO | [Ears](Ears) |
+| FAIRY_WINGS | TODO | [FairyWings](FairyWings) |
+| HALO | TODO | [Halo](Halo) |
+| HEART | TODO | [Heart](Heart) |
+| HELIX | TODO | [Helix](Helix) |
+| POINT | TODO | [Point](Point) |
+| WINGS | TODO | [Wings](Wings) |
+| WISP | TODO | [Wisp](Wisp) |

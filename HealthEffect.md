@@ -4,6 +4,10 @@
 
 
 
+Modifies the health of the user or target entity. Also rounds down to the nearest hitpoint/half a heart
+
+
+
 Defaults to {}
 
 

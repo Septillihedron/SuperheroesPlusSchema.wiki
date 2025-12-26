@@ -4,6 +4,12 @@
 
 
 
+Launches an entity. 
+Mode `OTHER`: Launched in the direction of the target entity. 
+Mode `SELF`: Launched in the direction the user is facing
+
+
+
 ## Properties
 
 

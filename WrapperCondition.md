@@ -4,6 +4,10 @@
 
 
 
+Checks if all inside conditions are true
+
+
+
 ## Properties
 
 

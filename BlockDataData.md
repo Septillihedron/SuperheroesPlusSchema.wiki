@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### material - Optional [Material](Material)
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to STONE
 
 
 
+TODO
+
+
+
 Defaults to -1
 
 
@@ -28,11 +40,19 @@ Defaults to -1
 
 
 
+TODO
+
+
+
 Defaults to -1
 
 
 
 ### type - Optional [Material](Material)
+
+
+
+TODO
 
 
 

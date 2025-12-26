@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers the location of the user or target entity after being offseted. 
+The location will be set as the location the trigger triggers for
+
+
+
 ## Properties
 
 

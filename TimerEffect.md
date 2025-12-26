@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for a number of times with a period and initial delay. 
+Target items will be forwarded
+
+
+
 ## Properties
 
 

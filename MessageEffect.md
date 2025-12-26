@@ -4,6 +4,10 @@
 
 
 
+Sends a chat message to the user or target player
+
+
+
 ## Properties
 
 

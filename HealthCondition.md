@@ -4,6 +4,10 @@
 
 
 
+Checks if the hp percentage of the user or target entity is in the range
+
+
+
 ## Properties
 
 

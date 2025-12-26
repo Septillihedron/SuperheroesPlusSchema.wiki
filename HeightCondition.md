@@ -4,6 +4,10 @@
 
 
 
+Checks if the user or target entity y coordinate is in the range
+
+
+
 ## Properties
 
 

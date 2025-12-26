@@ -4,6 +4,10 @@
 
 
 
+Replaces a block at the location for an amount of time. Retains the original block data
+
+
+
 ## Properties
 
 
@@ -30,7 +34,15 @@ Defaults to LOCATION
 
 
 
+TODO
+
+
+
 ### updatePhysics - Optional boolean
+
+
+
+TODO
 
 
 
@@ -42,11 +54,19 @@ Defaults to true
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### revertConditions - Optional [ConditionList](ConditionList)
+
+
+
+TODO
 
 
 
@@ -58,9 +78,17 @@ Defaults to {}
 
 
 
+TODO
+
+
+
 Defaults to -1
 
 
 
 ### block - Required [BlockData](BlockData)
+
+
+
+TODO
 

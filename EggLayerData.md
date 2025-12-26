@@ -4,11 +4,19 @@
 
 
 
+Creates drops of a specific item
+
+
+
 ## Properties
 
 
 
 ### type - Optional [Material](Material)
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to STONE
 
 
 
+TODO
+
+
+
 Defaults to 1
 
 
@@ -28,7 +40,15 @@ Defaults to 1
 
 
 
+TODO
+
+
+
 ### quantity - Optional integer
+
+
+
+TODO
 
 
 
@@ -40,6 +60,10 @@ Defaults to 1
 
 
 
+The conditions to check before running the skill. Requires SkillsLibrary
+
+
+
 Defaults to {}
 
 
@@ -48,7 +72,39 @@ Defaults to {}
 
 
 
+The type of skill
+
+
+
+### respectProtectionPlugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
+### respect_protection_plugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
 ### tickDelay - Optional [Duration](Duration)
+
+
+
+The delay between item drops
 
 
 

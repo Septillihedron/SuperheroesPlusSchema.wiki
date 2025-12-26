@@ -4,11 +4,19 @@
 
 
 
+Triggers when the user gets damaged
+
+
+
 ## Properties
 
 
 
 ### type - Required string
+
+
+
+TODO
 
 
 

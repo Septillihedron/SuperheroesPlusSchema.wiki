@@ -4,6 +4,11 @@
 
 
 
+Checks if all inside conditions are true. 
+The item will be set as the item in the specified slot of the user or target entity
+
+
+
 ## Properties
 
 

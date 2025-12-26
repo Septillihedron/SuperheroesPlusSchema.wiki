@@ -4,6 +4,10 @@
 
 
 
+Damages the user or the target entity
+
+
+
 ## Properties
 
 

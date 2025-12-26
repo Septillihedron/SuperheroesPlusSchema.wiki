@@ -4,6 +4,10 @@
 
 
 
+Checks the relative in-game time (time of day) of the world that the player is in against the range. Measured in milli-hours or hours*1000
+
+
+
 ## Properties
 
 

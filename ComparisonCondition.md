@@ -4,6 +4,10 @@
 
 
 
+Compares a variable
+
+
+
 ## Properties
 
 

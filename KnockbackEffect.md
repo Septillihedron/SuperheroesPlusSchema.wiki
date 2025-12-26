@@ -4,6 +4,10 @@
 
 
 
+Applies a velocity to the target entity in the direction that the user is looking as the direction
+
+
+
 ## Properties
 
 

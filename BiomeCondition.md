@@ -4,6 +4,10 @@
 
 
 
+Checks if the biome that the user, target entity, or location is in is one of the listed biomes
+
+
+
 ## Properties
 
 

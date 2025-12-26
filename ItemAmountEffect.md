@@ -4,6 +4,10 @@
 
 
 
+Modifies the item amount
+
+
+
 Defaults to {}
 
 

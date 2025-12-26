@@ -4,6 +4,10 @@
 
 
 
+Checks if the user is blocking
+
+
+
 Defaults to {}
 
 

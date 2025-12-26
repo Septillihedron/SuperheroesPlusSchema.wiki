@@ -4,6 +4,10 @@
 
 
 
+Checks if the location or the location of the user or target entity is in the range
+
+
+
 ## Properties
 
 

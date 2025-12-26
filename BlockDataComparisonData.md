@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### types - Optional Array of [Material](Material)
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to []
 
 
 
+TODO
+
+
+
 Defaults to -Infinity - Infinity
 
 
 
 ### age - Optional [RangeData](RangeData)
+
+
+
+TODO
 
 
 

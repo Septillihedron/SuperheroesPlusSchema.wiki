@@ -4,6 +4,11 @@
 
 
 
+Acts like a trigger. 
+Waits a duration of time before it triggers
+
+
+
 ## Properties
 
 

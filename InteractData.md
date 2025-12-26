@@ -4,11 +4,19 @@
 
 
 
+Triggers when the user interacts with a block or air
+
+
+
 ## Properties
 
 
 
 ### type - Required string
+
+
+
+TODO
 
 
 

@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for the target entity. 
+The new target entity will be set as the source of the projectile if the old target entity is a projectile, otherwise the target entity will remain the same
+
+
+
 ## Properties
 
 

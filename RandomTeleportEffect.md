@@ -4,6 +4,10 @@
 
 
 
+Teleports the user or target entity a random distance
+
+
+
 ## Properties
 
 

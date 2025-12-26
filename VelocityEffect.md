@@ -4,6 +4,10 @@
 
 
 
+Modifies the velocity of the user or target entity. Same as FLING
+
+
+
 ## Properties
 
 

@@ -4,6 +4,10 @@
 
 
 
+Checks if the target entity is tamed
+
+
+
 ## Properties
 
 

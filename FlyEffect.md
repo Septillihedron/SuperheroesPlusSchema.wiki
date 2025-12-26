@@ -4,6 +4,14 @@
 
 
 
+Sets the ability for the creative flight. Alias for FLYING 
+
+Modes: 
+SELF: For the user;
+OTHER: For the target entity.
+
+
+
 ## Properties
 
 

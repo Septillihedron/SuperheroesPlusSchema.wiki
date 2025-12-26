@@ -4,6 +4,10 @@
 
 
 
+Sets the user or target entity on fire. Same as FIRE
+
+
+
 ## Properties
 
 
@@ -28,4 +32,8 @@ Defaults to SELF
 
 
 ### fireTicks - Optional [Expression](Expression)
+
+
+
+TODO
 

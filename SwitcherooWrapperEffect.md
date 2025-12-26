@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+The target entity will be set as the original user.
+ the user will be set as the original target entity
+
+
+
 Defaults to {}
 
 

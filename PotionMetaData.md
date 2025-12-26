@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### type - Optional [PotionType](PotionType)
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to SWIFTNESS
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### upgraded - Optional boolean
+
+
+
+TODO
 
 
 

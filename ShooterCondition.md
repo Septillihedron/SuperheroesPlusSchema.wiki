@@ -4,6 +4,10 @@
 
 
 
+Checks whether the shooter of the `OTHER` entity is the `SELF` entity
+
+
+
 Defaults to {}
 
 

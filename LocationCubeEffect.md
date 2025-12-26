@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for every location in the cube around the user or target entity. 
+The location will be set as the location the trigger triggers for
+
+
+
 ## Properties
 
 

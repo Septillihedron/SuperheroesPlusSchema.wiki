@@ -4,6 +4,10 @@
 
 
 
+Pick up the target entity and places it on the user's head
+
+
+
 Defaults to {}
 
 

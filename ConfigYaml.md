@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### powerOnStart - Optional [PowerOnStartSettings](PowerOnStartSettings)
+
+
+
+TODO
 
 
 
@@ -20,7 +32,15 @@
 
 
 
+TODO
+
+
+
 ### heroCommand - Optional [HeroCommandSettings](HeroCommandSettings)
+
+
+
+TODO
 
 
 
@@ -28,5 +48,13 @@
 
 
 
+TODO
+
+
+
 ### disabledWorlds - Optional Array of string
+
+
+
+TODO
 

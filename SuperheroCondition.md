@@ -4,6 +4,10 @@
 
 
 
+Checks the hero against a list of heroes
+
+
+
 ## Properties
 
 
@@ -43,9 +47,9 @@ A list of effects that will run if this condition is false
 
 
 
-### heroes - Optional Array of string
+### heroes - Required Array of string
 
 
 
-Defaults to []
+TODO
 

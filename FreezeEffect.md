@@ -4,6 +4,10 @@
 
 
 
+Modifies the user or target entity freezing ticks (ie. powdered snow effect)
+
+
+
 Defaults to {}
 
 

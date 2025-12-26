@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### weightedHeroes - Optional Array of [RerollGroup.WeightedHero](RerollGroup.WeightedHero)
+
+
+
+TODO
 
 
 
@@ -20,7 +28,15 @@ Defaults to []
 
 
 
+TODO
+
+
+
 ### heroes - Optional Array of [RerollGroup.WeightedHero](RerollGroup.WeightedHero)
+
+
+
+TODO
 
 
 
@@ -29,4 +45,8 @@ Defaults to []
 
 
 ### item - Optional [ItemComparisonData](ItemComparisonData)
+
+
+
+TODO
 

@@ -4,6 +4,10 @@
 
 
 
+Inverts the inside condition
+
+
+
 ## Properties
 
 

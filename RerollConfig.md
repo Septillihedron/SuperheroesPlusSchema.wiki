@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,15 +16,23 @@
 
 
 
+TODO
+
+
+
 ### globalRerollSettings - Optional [GlobalRerollSettings](GlobalRerollSettings)
 
 
 
-default#
+default# # TODO
 
 
 
 ### rerollGroups - Optional Record of [RerollGroup](RerollGroup)
+
+
+
+TODO
 
 
 
@@ -32,15 +44,23 @@ Defaults to {}
 
 
 
+TODO
+
+
+
 ### global_reroll_settings - Optional [GlobalRerollSettings](GlobalRerollSettings)
 
 
 
-default#
+default# # TODO
 
 
 
 ### reroll_groups - Optional Record of [RerollGroup](RerollGroup)
+
+
+
+TODO
 
 
 

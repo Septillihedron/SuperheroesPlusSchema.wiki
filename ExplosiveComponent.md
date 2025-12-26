@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### isIncendiary - Optional boolean
+
+
+
+TODO
 
 
 

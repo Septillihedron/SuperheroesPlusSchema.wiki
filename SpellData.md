@@ -12,10 +12,10 @@ Differentiator: skill
 
 | skill | Description | Subtype |
 | - | - | - |
-| BLOCK_SPELL |  | [PlaceBlockSpell](PlaceBlockSpell) |
+| BLOCK_SPELL | A spell that places a block | [PlaceBlockSpell](PlaceBlockSpell) |
 | CUSTOM_SPELL |  | [CustomSpell](CustomSpell) |
-| EXPLOSION_SPELL |  | [ExplosionSpell](ExplosionSpell) |
-| FANGS_SPELL |  | [FangsSpell](FangsSpell) |
-| LIGHTNING_SPELL |  | [LightningSpell](LightningSpell) |
-| PROJECTILE_SPELL |  | [LaunchProjectileSpell](LaunchProjectileSpell) |
-| TRANSMUTATION_SPELL |  | [TransmutationSpell](TransmutationSpell) |
+| EXPLOSION_SPELL | A spell that spawns tnt | [ExplosionSpell](ExplosionSpell) |
+| FANGS_SPELL | A spell that spawns Evoker fangs | [FangsSpell](FangsSpell) |
+| LIGHTNING_SPELL | A spell that summons lightning where the player is looking | [LightningSpell](LightningSpell) |
+| PROJECTILE_SPELL | A spell that launches an entity in the direction the player is looking | [LaunchProjectileSpell](LaunchProjectileSpell) |
+| TRANSMUTATION_SPELL | A spell that replaces blocks | [TransmutationSpell](TransmutationSpell) |

@@ -4,6 +4,10 @@
 
 
 
+Checks if the user has a direct line of sight to the target entity
+
+
+
 ## Properties
 
 

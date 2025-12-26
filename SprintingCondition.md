@@ -4,6 +4,10 @@
 
 
 
+Checks if the user or target entity is sprinting
+
+
+
 Defaults to {}
 
 

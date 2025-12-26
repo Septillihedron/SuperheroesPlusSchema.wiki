@@ -4,6 +4,10 @@
 
 
 
+Checks if the player or entity is shifting
+
+
+
 ## Properties
 
 

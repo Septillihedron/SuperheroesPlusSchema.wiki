@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### strength - Optional integer
+
+
+
+TODO
 
 
 

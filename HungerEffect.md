@@ -4,6 +4,10 @@
 
 
 
+Modifies the hunger value of the user or target entity
+
+
+
 Defaults to {}
 
 

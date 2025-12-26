@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,9 +16,21 @@
 
 
 
+TODO
+
+
+
 ### author - Required string
 
 
 
+TODO
+
+
+
 ### pages - Required Array of string
+
+
+
+TODO
 

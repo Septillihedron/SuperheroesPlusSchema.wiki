@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### duration - Optional number
+
+
+
+TODO
 
 
 
@@ -24,6 +36,10 @@ Defaults to 5
 
 
 
+TODO
+
+
+
 Defaults to 0
 
 
@@ -32,11 +48,19 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 Defaults to true
 
 
 
 ### hasParticles - Optional boolean
+
+
+
+TODO
 
 
 

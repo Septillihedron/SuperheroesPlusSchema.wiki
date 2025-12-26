@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### radius - Optional number
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to 0.3
 
 
 
+TODO
+
+
+
 Defaults to 0.3
 
 
 
 ### resolution - Optional number
+
+
+
+TODO
 
 
 

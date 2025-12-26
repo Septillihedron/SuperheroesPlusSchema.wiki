@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### immuneToZombification - Optional boolean
+
+
+
+TODO
 
 
 

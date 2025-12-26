@@ -4,6 +4,10 @@
 
 
 
+Checks if the time since the get last effect triggered is after the cooldown
+
+
+
 ## Properties
 
 

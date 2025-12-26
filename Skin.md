@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,5 +16,13 @@
 
 
 
+TODO
+
+
+
 ### signature - Optional string
+
+
+
+TODO
 

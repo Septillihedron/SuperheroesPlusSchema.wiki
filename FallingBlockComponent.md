@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,11 +16,15 @@
 
 
 
-undocumented#
+undocumented# # TODO
 
 
 
 ### dropItem - Optional boolean
+
+
+
+TODO
 
 
 
@@ -28,11 +36,19 @@ Defaults to true
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### hurtEntities - Optional boolean
+
+
+
+TODO
 
 
 
@@ -44,11 +60,19 @@ Defaults to false
 
 
 
+TODO
+
+
+
 Defaults to 2
 
 
 
 ### maxDamage - Optional integer
+
+
+
+TODO
 
 
 

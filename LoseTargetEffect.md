@@ -4,6 +4,10 @@
 
 
 
+Make the user lose interest in the current target
+
+
+
 Defaults to {}
 
 

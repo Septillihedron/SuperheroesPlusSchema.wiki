@@ -4,6 +4,10 @@
 
 
 
+Summons lightning on the user or target entity.
+
+
+
 ## Properties
 
 

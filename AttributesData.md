@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### attributes - Optional Mapping from [Attribute](Attribute) to number
+
+
+
+TODO
 
 
 
@@ -20,7 +28,15 @@ Defaults to {}
 
 
 
+TODO
+
+
+
 ### equipmentSlot - Optional [EquipmentSlotGroup](EquipmentSlotGroup)
+
+
+
+TODO
 
 
 
@@ -32,9 +48,17 @@ Defaults to ANY
 
 
 
+TODO
+
+
+
 Defaults to MULTIPLY_SCALAR
 
 
 
 ### unique_key - Optional string
+
+
+
+TODO
 

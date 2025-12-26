@@ -4,9 +4,17 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### itemStackData - Optional [ItemStackData](ItemStackData)
+
+
+
+TODO
 

@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### red - Optional integer
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to -1
 
 
 
+TODO
+
+
+
 Defaults to -1
 
 
 
 ### blue - Optional integer
+
+
+
+TODO
 
 
 

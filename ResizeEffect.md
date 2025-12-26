@@ -4,6 +4,10 @@
 
 
 
+Resizes the user or target entity (for slimes, magma cubes, and phantoms)
+
+
+
 ## Properties
 
 

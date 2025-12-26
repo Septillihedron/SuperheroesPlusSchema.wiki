@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### hasChest - Optional boolean
+
+
+
+TODO
 
 
 

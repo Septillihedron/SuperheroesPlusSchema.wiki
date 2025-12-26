@@ -4,6 +4,10 @@
 
 
 
+Triggers periodically every couple of ticks
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### period - Optional [Duration](Duration)
+
+
+
+TODO
 
 
 

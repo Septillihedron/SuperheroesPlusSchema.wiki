@@ -4,6 +4,10 @@
 
 
 
+Sets the gliding mode of the user or target entity (works even if an Elytra is not equipped)
+
+
+
 ## Properties
 
 

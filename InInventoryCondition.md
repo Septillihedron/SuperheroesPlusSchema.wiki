@@ -4,6 +4,10 @@
 
 
 
+Checks if the user have their inventory GUI opened
+
+
+
 Defaults to {}
 
 

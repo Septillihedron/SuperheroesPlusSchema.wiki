@@ -4,6 +4,10 @@
 
 
 
+Shoot an arrow to the location of the target entity
+
+
+
 ## Properties
 
 

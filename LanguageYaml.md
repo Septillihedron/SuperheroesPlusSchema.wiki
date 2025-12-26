@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### chatLanguageSettings - Optional [ChatLanguageSettings](ChatLanguageSettings)
+
+
+
+TODO
 
 
 
@@ -20,9 +32,21 @@
 
 
 
+TODO
+
+
+
 ### Chat - Optional [ChatLanguageSettings](ChatLanguageSettings)
 
 
 
+TODO
+
+
+
 ### GUI - Optional [GUILanguageSettings](GUILanguageSettings)
+
+
+
+TODO
 

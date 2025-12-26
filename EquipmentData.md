@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### chest - Optional [EquipableData](EquipableData)
+
+
+
+TODO
 
 
 
@@ -20,7 +32,15 @@
 
 
 
+TODO
+
+
+
 ### feet - Optional [EquipableData](EquipableData)
+
+
+
+TODO
 
 
 
@@ -28,7 +48,15 @@
 
 
 
+TODO
+
+
+
 ### offhand - Optional [EquipableData](EquipableData)
+
+
+
+TODO
 
 
 
@@ -36,7 +64,15 @@
 
 
 
+TODO
+
+
+
 ### chestplate - Optional [EquipableData](EquipableData)
+
+
+
+TODO
 
 
 
@@ -44,9 +80,21 @@
 
 
 
+TODO
+
+
+
 ### boots - Optional [EquipableData](EquipableData)
 
 
 
+TODO
+
+
+
 ### hand - Optional [EquipableData](EquipableData)
+
+
+
+TODO
 

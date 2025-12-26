@@ -4,6 +4,10 @@
 
 
 
+Cancels the event that triggered this effect
+
+
+
 Defaults to {}
 
 

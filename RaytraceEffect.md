@@ -4,6 +4,13 @@
 
 
 
+Acts like a trigger. 
+Sends out a raytrace that collides with entities or blocks in the direction that the user or target entity is looking. 
+The target entity will be set as the collided entity. 
+The location will be set as the location of the collided block
+
+
+
 ## Properties
 
 

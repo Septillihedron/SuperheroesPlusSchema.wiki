@@ -4,6 +4,10 @@
 
 
 
+Checks the light level
+
+
+
 ## Properties
 
 

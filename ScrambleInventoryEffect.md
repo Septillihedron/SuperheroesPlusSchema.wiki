@@ -4,6 +4,10 @@
 
 
 
+Scrambles the inventory of the user or target entity
+
+
+
 Defaults to {}
 
 

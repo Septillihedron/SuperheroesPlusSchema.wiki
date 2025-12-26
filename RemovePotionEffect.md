@@ -4,6 +4,10 @@
 
 
 
+Removes potion effects from the user or target entity
+
+
+
 ## Properties
 
 

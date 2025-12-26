@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### duration - Optional number
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to 2.5
 
 
 
+TODO
+
+
+
 Defaults to PORTAL
 
 
 
 ### amount - Optional integer
+
+
+
+TODO
 
 
 
@@ -36,11 +52,15 @@ Defaults to 1
 
 
 
-undocumented#
+undocumented# # TODO
 
 
 
 ### extra - Optional number
+
+
+
+TODO
 
 
 
@@ -52,7 +72,15 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 ### numberOfParticles - Optional integer
+
+
+
+TODO
 
 
 

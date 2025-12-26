@@ -4,6 +4,10 @@
 
 
 
+Applies the potion effect to the user or target entity
+
+
+
 ## Properties
 
 

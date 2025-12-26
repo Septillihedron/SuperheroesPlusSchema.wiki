@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### colouredName - Optional string
+
+
+
+TODO
 
 
 
@@ -20,7 +32,15 @@
 
 
 
+TODO
+
+
+
 ### heroGainedSound - Optional [SoundData](SoundData)
+
+
+
+TODO
 
 
 
@@ -28,11 +48,23 @@
 
 
 
+TODO
+
+
+
 ### icon - Optional [ItemStack](ItemStack)
 
 
 
+TODO
+
+
+
 ### skills - Optional [SkillsContainer](SkillsContainer)
+
+
+
+TODO
 
 
 
@@ -41,6 +73,10 @@ Defaults to {}
 
 
 ### plusUltraSkills - Optional [PlusUltraSkillsContainer](PlusUltraSkillsContainer)
+
+
+
+TODO
 
 
 

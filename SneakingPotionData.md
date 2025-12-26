@@ -4,6 +4,14 @@
 
 
 
+Gives the hero a potion effect when sneaking
+
+
+
+Defaults to {}
+
+
+
 ## Properties
 
 
@@ -12,7 +20,15 @@
 
 
 
+TODO
+
+
+
 ### duration - Optional number
+
+
+
+TODO
 
 
 
@@ -24,11 +40,19 @@ Defaults to 5
 
 
 
+TODO
+
+
+
 Defaults to 0
 
 
 
 ### ambient - Optional boolean
+
+
+
+TODO
 
 
 
@@ -40,6 +64,10 @@ Defaults to true
 
 
 
+TODO
+
+
+
 Defaults to true
 
 
@@ -48,9 +76,41 @@ Defaults to true
 
 
 
+The conditions to check before running the skill. Requires SkillsLibrary
+
+
+
 Defaults to {}
 
 
 
 ### skill - Optional string
+
+
+
+The type of skill
+
+
+
+### respectProtectionPlugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
+### respect_protection_plugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
 

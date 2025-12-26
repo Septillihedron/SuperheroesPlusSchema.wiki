@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for the item in the slot. 
+The item will be set to the item in the slot
+
+
+
 ## Properties
 
 

@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for every entity in the range. 
+The target entity will be set to the entity this trigger triggers for
+
+
+
 ## Properties
 
 

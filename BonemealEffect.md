@@ -4,6 +4,10 @@
 
 
 
+Applies bonemeal to the location or location of the user or target entity
+
+
+
 ## Properties
 
 

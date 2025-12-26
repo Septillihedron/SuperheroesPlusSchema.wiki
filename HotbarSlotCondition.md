@@ -4,6 +4,10 @@
 
 
 
+Checks if the held item/main hand in in a range of hotbar slots
+
+
+
 ## Properties
 
 

@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,9 +16,17 @@
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### equipment - Optional [EquipmentData](EquipmentData)
+
+
+
+TODO
 

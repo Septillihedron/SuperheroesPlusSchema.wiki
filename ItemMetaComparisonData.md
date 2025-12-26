@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,9 +16,21 @@
 
 
 
+TODO
+
+
+
 ### lore - Required [LoreData](LoreData)
 
 
 
+TODO
+
+
+
 ### enchants - Required [EnchantComparisonData](EnchantComparisonData)
+
+
+
+TODO
 

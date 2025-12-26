@@ -4,6 +4,10 @@
 
 
 
+Modifies a furnace's burn time
+
+
+
 Defaults to {}
 
 

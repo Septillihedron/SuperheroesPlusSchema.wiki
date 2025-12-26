@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,11 +16,23 @@
 
 
 
+TODO
+
+
+
 ### lore - Optional Array of string
 
 
 
+TODO
+
+
+
 ### isUnbreakable - Optional boolean
+
+
+
+TODO
 
 
 
@@ -28,11 +44,19 @@ Defaults to false
 
 
 
+TODO
+
+
+
 Defaults to 0
 
 
 
 ### customModelData - Optional integer
+
+
+
+TODO
 
 
 
@@ -44,11 +68,23 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 ### trim - Optional [TrimData](TrimData)
 
 
 
+TODO
+
+
+
 ### flags - Optional Array of [ItemFlag](ItemFlag)
+
+
+
+TODO
 
 
 
@@ -60,11 +96,23 @@ Defaults to []
 
 
 
+TODO
+
+
+
 ### color - Optional [LeatherArmorColor](LeatherArmorColor)
 
 
 
+TODO
+
+
+
 ### enchantments - Optional Mapping from [Enchantment](Enchantment) to integer
+
+
+
+TODO
 
 
 

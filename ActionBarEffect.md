@@ -4,6 +4,10 @@
 
 
 
+Sends an action bar to the user or target entity
+
+
+
 ## Properties
 
 

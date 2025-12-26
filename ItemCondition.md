@@ -4,6 +4,10 @@
 
 
 
+Checks the item or the item in the declared slot against the declared item
+
+
+
 ## Properties
 
 

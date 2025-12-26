@@ -4,6 +4,10 @@
 
 
 
+Checks whether the user or target entity has the potion effect
+
+
+
 ## Properties
 
 

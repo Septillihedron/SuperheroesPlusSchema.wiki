@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### isEnabled - Required boolean
+
+
+
+TODO
 
 
 
@@ -20,5 +32,13 @@
 
 
 
+TODO
+
+
+
 ### showHero - Required boolean
+
+
+
+TODO
 

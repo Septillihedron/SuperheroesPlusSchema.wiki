@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### noPermission - Optional string
+
+
+
+TODO
 
 
 
@@ -20,7 +32,15 @@
 
 
 
+TODO
+
+
+
 ### heroCommandCooldown - Optional string
+
+
+
+TODO
 
 
 
@@ -28,7 +48,15 @@
 
 
 
+TODO
+
+
+
 ### invalidPlayerMessage - Optional string
+
+
+
+TODO
 
 
 
@@ -36,5 +64,13 @@
 
 
 
+TODO
+
+
+
 ### invalidRerollGroupMessage - Optional string
+
+
+
+TODO
 

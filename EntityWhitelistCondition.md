@@ -4,6 +4,10 @@
 
 
 
+Checks the target entity against this whitelist/blacklist
+
+
+
 ## Properties
 
 

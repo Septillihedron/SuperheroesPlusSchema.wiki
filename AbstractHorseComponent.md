@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### tamingDifficulty - Optional integer
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to 1
 
 
 
+TODO
+
+
+
 Defaults to 0.7
 
 
@@ -28,11 +40,19 @@ Defaults to 0.7
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### hasSaddle - Optional boolean
+
+
+
+TODO
 
 
 

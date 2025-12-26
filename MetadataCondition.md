@@ -4,6 +4,10 @@
 
 
 
+Compares a user defined variable
+
+
+
 ## Properties
 
 

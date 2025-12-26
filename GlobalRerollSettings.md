@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### itemEnabled - Optional boolean
+
+
+
+TODO
 
 
 
@@ -20,5 +28,13 @@ Defaults to true
 
 
 
+TODO
+
+
+
 ### itemCooldown - Optional number
+
+
+
+TODO
 

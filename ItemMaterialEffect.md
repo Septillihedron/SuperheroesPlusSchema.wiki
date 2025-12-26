@@ -4,6 +4,10 @@
 
 
 
+Changes the item type in a slot
+
+
+
 ## Properties
 
 

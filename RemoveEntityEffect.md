@@ -4,6 +4,10 @@
 
 
 
+Removes the user or target entity
+
+
+
 Defaults to {}
 
 

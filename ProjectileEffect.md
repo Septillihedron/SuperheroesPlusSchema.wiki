@@ -4,6 +4,13 @@
 
 
 
+Shoots an entity from the user. 
+Mode `SELF`: Shoots in the direction that the user is looking. 
+Mode `OTHER`: Shoots at the target entity. 
+Mode `LOCATION`: Shoots at the location
+
+
+
 ## Properties
 
 

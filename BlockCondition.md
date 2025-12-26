@@ -4,6 +4,10 @@
 
 
 
+Checks if the location has one of the listed blocks
+
+
+
 ## Properties
 
 

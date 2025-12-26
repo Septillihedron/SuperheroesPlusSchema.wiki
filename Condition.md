@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 Differentiator: type
 
 
@@ -24,17 +28,20 @@ Differentiator: type
 | GLIDING | Checks if the user gliding | [GlidingCondition](GlidingCondition) |
 | HEALTH | Checks if the hp percentage of the user or target entity is in the range | [HealthCondition](HealthCondition) |
 | HEIGHT | Checks if the user or target entity y coordinate is in the range | [HeightCondition](HeightCondition) |
+| HERO | Checks the hero against a list of heroes | [SuperheroCondition](SuperheroCondition) |
 | HOTBARSLOT | Checks if the held item/main hand in in a range of hotbar slots | [HotbarSlotCondition](HotbarSlotCondition) |
 | INBLOCK | Checks if the user or target entity is in one of the listed blocks | [InBlockCondition](InBlockCondition) |
 | ININVENTORY | Checks if the user have their inventory GUI opened | [InInventoryCondition](InInventoryCondition) |
 | ITEM | Checks the item or the item in the declared slot against the declared item | [ItemCondition](ItemCondition) |
-| ITEMWRAPPER | Checks if all inside conditions are true. \nThe item will be set as the item in the specified slot of the user or target entity | [ItemWrapperCondition](ItemWrapperCondition) |
+| ITEMWRAPPER | Checks if all inside conditions are true. 
+The item will be set as the item in the specified slot of the user or target entity | [ItemWrapperCondition](ItemWrapperCondition) |
 | LIGHT | Checks the light level | [LightCondition](LightCondition) |
 | METADATA | Compares a user defined variable | [MetadataCondition](MetadataCondition) |
 | NOT | Inverts the inside condition | [NOTCondition](NOTCondition) |
 | NPC | Checks if the user or target entity is an npc | [NPCCondition](NPCCondition) |
 | ONGROUND | Checks if the user or target entity is on the ground | [OnGroundCondition](OnGroundCondition) |
 | OR | ORs all the conditions inside | [ORCondition](ORCondition) |
+| PERMISSION | Checks whether the user or target entity has the command permission | [PermissionCondition](PermissionCondition) |
 | POTIONEFFECT | Checks whether the user or target entity has the potion effect | [PotionEffectCondition](PotionEffectCondition) |
 | SHIELDED | Checks if the user is blocking | [ShieldedCondition](ShieldedCondition) |
 | SHOOTER | Checks whether the shooter of the `OTHER` entity is the `SELF` entity | [ShooterCondition](ShooterCondition) |

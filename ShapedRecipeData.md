@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### recipe - Required Array of string
+
+
+
+TODO
 
 
 
@@ -20,6 +28,10 @@ Defaults to []
 
 
 
+TODO
+
+
+
 Defaults to {}
 
 
@@ -28,9 +40,21 @@ Defaults to {}
 
 
 
+TODO
+
+
+
 ### uniqueKey - Required string
 
 
 
+TODO
+
+
+
 ### unique_key - Required string
+
+
+
+TODO
 

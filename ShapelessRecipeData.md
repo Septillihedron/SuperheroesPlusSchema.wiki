@@ -4,6 +4,10 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
@@ -12,7 +16,15 @@
 
 
 
+TODO
+
+
+
 ### ingredients - Required Mapping from [Material](Material) to integer
+
+
+
+TODO
 
 
 
@@ -24,5 +36,13 @@ Defaults to {}
 
 
 
+TODO
+
+
+
 ### unique_key - Required string
+
+
+
+TODO
 

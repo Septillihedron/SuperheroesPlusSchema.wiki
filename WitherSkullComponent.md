@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### isCharged - Optional boolean
+
+
+
+TODO
 
 
 

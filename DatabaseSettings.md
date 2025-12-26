@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### type - Optional string
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to YAML
 
 
 
+TODO
+
+
+
 Defaults to this needs filling with your host name if using mysql
 
 
 
 ### port - Optional integer
+
+
+
+TODO
 
 
 
@@ -36,6 +52,10 @@ Defaults to 3306
 
 
 
+TODO
+
+
+
 Defaults to this needs filling with the database name if using mysql
 
 
@@ -44,11 +64,19 @@ Defaults to this needs filling with the database name if using mysql
 
 
 
+TODO
+
+
+
 Defaults to this needs filling with the username of the account being used to connect
 
 
 
 ### password - Optional string
+
+
+
+TODO
 
 
 

@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### sound - Optional [Sound](Sound)
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to ENTITY_GENERIC_EXPLODE
 
 
 
+TODO
+
+
+
 Defaults to 1.0
 
 
 
 ### pitch - Optional number
+
+
+
+TODO
 
 
 

@@ -4,6 +4,10 @@
 
 
 
+Teleports the user to the location or the location of the target entity
+
+
+
 Defaults to {}
 
 

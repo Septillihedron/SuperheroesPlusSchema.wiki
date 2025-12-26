@@ -4,11 +4,19 @@
 
 
 
+Prevents being targeted by entities
+
+
+
 ## Properties
 
 
 
 ### conditions - Optional [ConditionListWrapper](ConditionListWrapper)
+
+
+
+The conditions to check before running the skill. Requires SkillsLibrary
 
 
 
@@ -20,7 +28,39 @@ Defaults to {}
 
 
 
+The type of skill
+
+
+
+### respectProtectionPlugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
+### respect_protection_plugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
 ### mustSneak - Optional boolean
+
+
+
+Whether the player must be sneaking to prevent targeting
 
 
 
@@ -28,5 +68,13 @@ Defaults to {}
 
 
 
+Whether the player must have invisibility to prevent targeting
+
+
+
 ### sneak - Optional boolean
+
+
+
+Whether the player must be sneaking to prevent targeting
 

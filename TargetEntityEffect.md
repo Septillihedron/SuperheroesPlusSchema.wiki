@@ -4,6 +4,10 @@
 
 
 
+If the user is a mob, sets the target of the user to the target entity
+
+
+
 Defaults to {}
 
 

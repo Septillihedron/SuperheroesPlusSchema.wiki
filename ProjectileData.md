@@ -4,11 +4,19 @@
 
 
 
+Acts like the DAMAGEDBYPROJECTILE and DAMAGEDENTITYWITHPROJECTILE triggers combined
+
+
+
 ## Properties
 
 
 
 ### type - Required string
+
+
+
+TODO
 
 
 

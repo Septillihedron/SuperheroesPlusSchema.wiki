@@ -4,6 +4,12 @@
 
 
 
+Acts like a trigger. 
+Triggers for the nearest entity in the radius. 
+The target entity will be set as the nearest entity
+
+
+
 ## Properties
 
 

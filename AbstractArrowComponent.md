@@ -4,11 +4,19 @@
 
 
 
+TODO
+
+
+
 ## Properties
 
 
 
 ### knockbackStrength - Optional integer
+
+
+
+TODO
 
 
 
@@ -20,11 +28,19 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 Defaults to 2.0
 
 
 
 ### pierceLevel - Optional integer
+
+
+
+TODO
 
 
 
@@ -36,11 +52,19 @@ Defaults to 0
 
 
 
+TODO
+
+
+
 Defaults to false
 
 
 
 ### pickupStatus - Optional [AbstractArrow.PickupStatus](AbstractArrow.PickupStatus)
+
+
+
+TODO
 
 
 

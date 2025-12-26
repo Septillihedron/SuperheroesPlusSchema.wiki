@@ -16,6 +16,34 @@
 
 
 
+The type of skill
+
+
+
+### respectProtectionPlugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
+### respect_protection_plugins - Optional boolean
+
+
+
+Whether to respect protection plugins
+
+
+
+Defaults to true
+
+
+
 ### trigger - Required [TriggerData](TriggerData)
 
 

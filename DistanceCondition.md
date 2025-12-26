@@ -4,6 +4,10 @@
 
 
 
+Checks if the distance between the user and target entity is in the range
+
+
+
 ## Properties
 
 
